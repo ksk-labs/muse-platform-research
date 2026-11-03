@@ -1,0 +1,16 @@
+{
+  "exceptions": {},
+  "excluded": [
+    "CHANGELOG.md"
+  ],
+  "hard_cap": {
+    "code": 600,
+    "docs": 600
+  },
+  "over_cap": {},
+  "soft_target": {
+    "code": 300,
+    "docs": 300
+  },
+  "version": 2
+}
