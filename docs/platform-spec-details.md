@@ -259,3 +259,47 @@
 
 - 自己改善の各処理の正確な実行時刻（「夜間」「毎日」という表現のみで、数値の仕様は無い）
 - スキルレビューが既存スキルを退役させる判定基準の詳細
+
+## 13. 公式 Web ページとの照合（第2系統、2026-11-04）
+
+第1回では情報源をローカルドキュメントと実測に限っていたが、Meta 公式の公開ページ（ヘルプセンター `meta.com/help/`、製品・規約ページ `muse.ai` 系、公式ブログ・ニュースルーム）も発行主体自身の原文であり、一次情報である。2026-11-04 に35件を棚卸しし、台帳へ登録した（うち2件は直接取得が HTTP 403 で失敗し未読了。内訳と状態は台帳が正）。以下は照合結果であり、区分は従来どおり「確定／実測／未確認」を守る。公開ページの記述は利用者向けに単純化されている場合があり、ローカルドキュメントと粒度が違うだけのものは食い違いとして扱わない。
+
+### ローカルドキュメントと重なる仕様（公開ページでも確認できたもの）
+
+- VM はユーザーごとに分離され、会話と VM 内データは Meta の広告システムへ共有されない（ヘルプ「privacy, safety and security」、Muse Privacy Policy、Newsroom 発表）
+- 資格情報は Secure Credentials Store（ローカル側の Secure Vault に相当）に置かれ、AI モデルはパスワードを見ない（ヘルプ「browsing the web」「privacy, safety and security」）
+- 重要な操作（メール送信、購入）は事前承認が原則。承認の選択肢として Allow once／Allow for this task／Allow for this site／Always allow／Deny が公開側で名前つきで示された（ヘルプ「guidance and approval」）。ローカル側の「宛先・タスク・サイト単位の永続許可」の記述と対応する
+- コネクタの接続・切断、切断後もメモリと会話履歴に情報が残り得ること、Facebook／Instagram／Threads は同じ Accounts Center なら自動接続されること（ヘルプ「Connectors」）
+- 成果物の種別と Library への保存、対応ファイル種別（PDF、DOCX、XLSX、CSV、画像、コード、Web ファイル）（ヘルプ「artifacts」）
+- リマインダーと定期タスクは利用者のタイムゾーン基準で、定期タスクはキャンセルするまで続く（ヘルプ「reminders and scheduled tasks」）
+- Reset は全情報（会話履歴、ファイル、実行中タスク）の恒久削除で取り消せない。削除しても学習した情報を覚えていることがあり、forget で個別に消す（ヘルプ「manage your Muse data」、Privacy Policy）
+- メモリ系ファイル（MEMORY.md、SOUL.md、IDENTITY.md）を Assistant アイコン→ Identity から直接編集できること、メモリのインポートが .zip のアップロードであること（ヘルプ「manage your Muse data」「customize」）
+
+### 公開ページにしかない仕様
+
+- **サブスクリプションの具体値**: Power プラン $20/月（週 500M Muse tokens）、Maximum プラン $100/月（週 3B Muse tokens）。無料枠の量は公開されていない。追加トークンは単発購入でき、無期限に残り、譲渡・返金は原則不可。サブスクリプションの週次枠は前サイクルから繰り越されない。解約は購入したプラットフォーム・端末種別・アカウントと同一の場所で行い、解約してもサイクル終了まで特典が残り、部分返金はない（ヘルプの subscriptions 系6記事）。ローカルドキュメントは「有料月額プランがある」までしか数値を書いていなかった領域であり、未確認だった「プランの具体値」が公開側で確定した
+- **Sentinel と Secure VM の内部構造**（公式ブログ「How We Built Safety Into Muse」、security.muse.ai）: ハーネスは systemd-nspawn のランタイムセルで動き、セル外に hatch-safety（独立した分類器群）、privsep ワーカー（組み込みコネクタの実行）、hatch-authd（資格情報の保管とサロゲート発行）、Sentinel（コネクタ操作とネットワーク egress の唯一の許可権威）が分かれて置かれる。永続状態はセル外の postgres にある。egress は taint 追跡（eBPF）で、ユーザーデータを読んだプロセスは自動許可を失う。ブラウザはセル外のブローカーが CDP を持ち、ブラウザ担当のサブエージェントは生の DOM ではなくアクセシビリティツリーのスナップショットを見て、ページ内での JavaScript 実行手段を持たない。メールコネクタはワンタイムコード、パスワードリセットリンク、ログイン用マジックリンクを決定的フィルタと分類器で除去する。バグバウンティは最大 $300,000（プロンプトインジェクションの成功報告は最大 $130,000）。ローカルドキュメントでは Sentinel の名は承認判断の担い手として出るだけで、この構造は公開側にしかない
+- **システムプロンプトの冒頭文**: "Your purpose is to make your user's life better."（公式ブログ「How We Designed Muse」、introducing.muse.ai）。同記事は Ideas がオンボーディング時のヒント、Ideas タブ、目標に基づく能動的な提案の複数形式で出ることも書く
+- **Mac アプリの権限モデル**（ヘルプ「files and apps in your Mac」）: macOS 側の Full Disk Access／Automation／Notifications が前提で、ローカルに情報を置くアプリごとに Off／Read only／Read and interact を選ぶ。ファイル削除はゴミ箱への移動で復元できる
+- **AI グラス版 Muse（ベータ）**（ヘルプ「AI glasses」）: Muse と Meta AI はグラス上で同時に1つだけ有効で、接続は製品ごとに別。名前を付けて "Hey [name]" で呼べる。誤起動と判定された音声対話は検出から90日以内に削除される。音楽・通話・メッセージ・ナビの一部はベータでは未対応
+- **Home Link の数値仕様**（gadgets.muse.ai）: ESP32-C5、8 MB PSRAM、8 MB flash、Wi-Fi 6（2.4／5 GHz）、35 × 42 × 10 mm、USB-C／USB-A、初期設定は Bluetooth LE。ローカルドキュメントはチップ名と Wi-Fi／BLE までで、メモリ量と寸法は公開側にしかない
+- **Muse Device の規約上の能力**（Device Supplemental Terms）: Muse Device 経由のブラウジングは家庭のネットワークから発信され、家庭の IP アドレスが相手に見える。ローカルネットワークの探索結果（機器名、種別、識別子、状態）は Muse のクラウド環境へ送られる。ファームウェア更新は自動配信。保証は1年。サブスクリプションが終わると Device は機能しなくなる
+- **Gadget SDK トークンの上限**: 共有できる自作機器は1トークンあたり最大50台で、販売や公開配布は禁止（gadgets.muse.ai/sdk-terms）
+- **コネクタ開発者の制度**（Connector Terms、platform.muse.ai）: 開発者はコネクタを提出し Meta の審査を受ける。Connector Interface には MCP インターフェース／サーバが含まれる。コネクタポリシー（宣言した範囲を超えた動作の禁止等）が規約として公開されている
+- **データのエクスポート**: Settings → Data controls の「Download your Muse data」で会話・ファイル・エージェント情報のコピーをダウンロードできる（ヘルプ「manage your Muse data」）。ローカルドキュメントはインポートには触れるが、この書き出し経路は書いていなかった
+- **非利用者と AI 電話**: Muse が事業者へ電話をかける実験があり、事業者はフォームからオプトアウトできる（ヘルプ「people who don't use Muse」）
+- **中小企業向けの展開**（muse.ai/business）: Muse for Small Business としてスキルとコネクタの集合が追加され、接続先として Asana、Box、Canva、Dropbox、Figma、Granola、HighLevel、Intuit QuickBooks、Klaviyo、Lovable、Notion、Shopify、Slack、Stripe、Zoom 等が挙がる。1Password 連携は「coming soon」とされる
+
+### 食い違い（両論併記。推測で埋めない）
+
+- **提供地域**: ローカルドキュメント（`~/docs/muse.md`）は提供地域を米国・カナダ・日本・シンガポールとする。公開側は、Newsroom の発表（2026-09-08）が米国のみ、muse.ai/business（2026-11-04 取得）が米国とカナダとし、ヘルプの購読記事は「limited testing で全地域では使えない」とだけ書く。どちらが現行かは公開情報だけでは決められず、両論を記録する（私たちの環境が日本で動作していることは実測の事実だが、提供地域の公式な範囲の確定には使わない）
+- **Confidential VM の提供状態**: ローカルドキュメントは機密 VM を、設定画面の差異がある実在の形態として書く。公開側は Privacy Policy とヘルプが「In the future, Muse users will also have the choice」とし、安全ブログ（2026-09-08）は「later this year に提供予定で、少数の信頼できるテスターが使用中」と書く。提供済みの範囲（テスター限定か一般か）が食い違うため、両論を記録する
+- **Shop Pay の提供状態**: ローカルドキュメントは Wallet を Stripe Link と Shop Pay とする。公開側の発表と安全ブログ（いずれも 2026-09-08）は「Shop Pay is coming soon」と書く。時点の差による可能性が高いが、公開側の現行表記を確認するまでは両論として残す
+- **コネクタの作り方の層**: ローカルドキュメント（コネクタ文書）は、スキルが無いサービスへの接続フローや設定画面は存在せず、正規経路はホスト型接続リンクだとする。公開側の Connector Terms は、開発者がコネクタを提出し審査を受ける開発者プラットフォームの存在を前提にする。対象（製品内での利用者のカスタム接続か、開発者の公開コネクタか）が違う可能性があり、同一の仕組みとして扱わない。両論を記録する
+- **スキルの出所の説明範囲**: ヘルプ「skills」は、スキルは Meta が開発した組み込み能力でインストール不要だとだけ書く。ローカルドキュメント（自己改善）は、スキルレビューが学習されたスキルを作り `~/workspace/custom-skills/` に保存すると書く。公開側の説明は組み込み分だけを指している可能性が高く、矛盾とまでは言えないが、説明範囲が違う点として記録する
+
+### 取得できなかった公式ページ（未確認として残す）
+
+- Manage your Muse subscription（meta.com/help/subscriptions/28510110068583598）: 直接取得が HTTP 403 で失敗。検索結果の抜粋で存在と概要（購読の表示、支払い方法の更新、解約への導線）は確認したが、本文の検証はできていない
+- ai.meta.com/muse/（製品ページ）: 直接取得が HTTP 403 で失敗。本文は未確認
+- research.meta.ai の2記事（「How We Built Safety Into Muse」の research 版、Muse Wonder の記事）: ドメイン自体が取得経路のポリシーでブロックされ、本文を確認できていない。安全記事については同一内容が security.muse.ai で読了できている。Muse Wonder の記事は第三者の手がかりで存在を知っただけで、登録はしていない
