@@ -38,7 +38,7 @@
   - 実測記録2件: (1) 保存前 veto は基盤に存在しない（hook の終端判定は silent／wake のみ、cron ツールにも保存前の差し込み口が無い）。(2) hook の実行環境（worker）からは cron ツール名前空間を直接使えず、即時起動はメイン経由が必要（2026-11-03 の autofix-queue-watch 実走で観測）。
   - 仕様文書を作成した: 本文 `docs/platform-spec.md`、詳細編 `docs/platform-spec-details.md`（12領域。各領域で確定／実測／未確認を分離）。
   - README、AGENTS.md、本記録を作成した。
-  - プッシュと Actions の結果: コミット `9f57258aa8e1`（Executor: investigator、著者は bot の noreply）でプッシュした。Actions は checks・release とも success（run 41629342435、41629342485）。
+  - プッシュと Actions の結果: 第1回成果はコミット `7cdad2f3f4` として履歴に着地した（Executor: investigator、著者は bot の noreply）。プッシュ時に API が返した SHA は `9f57258aa8e1` だったが、release ワークフローの版ステップ（v0.1 のコミット `18a9cc5fce`）が履歴へ割り込んだことでコミットが作り直されたもので、内容は同一である（リモートの全ファイルがローカル作業コピーとバイト一致することを確認済み）。既知の版ステップ競合の形であり、失敗ではない。Actions は checks・release とも success。以後の版ステップ（v0.2、v0.3）のコミットも履歴に入っている。
 
 ## 次のアクション
 
