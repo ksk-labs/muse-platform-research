@@ -2384,6 +2384,17 @@
       "version": "実測日 2026-11-06",
       "read_at": "2026-11-06",
       "status": "実測済み（証拠として記録）"
+    },
+    {
+      "id": "meas-2026-11-06-cron-run-overlap",
+      "kind": "実測記録",
+      "title": "cron の run が重なった場合の基盤の扱い（同時実行されず、キューは最新の1件だけが残り、古い発火は scheduled_occurrence_coalesced で取り消されること）の確認",
+      "path": "（2026-11-06 の実測。2分間隔・実行約3.5分の試験ジョブ cr-l68-cron-overlap-test で発火8回を観測。報告書は ~/workspace/muse_platform_research/.scratch/cr-l68-cron-overlap-measurement.md、時刻印の証跡は同 .scratch/cron-overlap-markers.log。試験ジョブは削除済み）",
+      "domain": "定期実行と見張り",
+      "grade": 1,
+      "version": "実測日 2026-11-06",
+      "read_at": "2026-11-06",
+      "status": "実測済み（証拠として記録）"
     }
   ]
 }
