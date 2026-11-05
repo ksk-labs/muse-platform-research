@@ -69,7 +69,7 @@
 - [ ] 実測: 成果物 inspect の診断範囲（発動条件: inspect を要する実案件が発生したとき）。診断で検出できた不整合の種類を記録する。
 - [x] 試行3の成功条件の判定（発動条件: 本プロジェクトの次回作業時）。記録だけで方向を間違えずに再開できたかを判定し、結果を knowledge-sources の評価記録（`evaluations/2026-10-27-yori.md`）へ追記する。→ 判定は 2026-11-04 に完了（成功。決定事項に記録）。残るのは knowledge-sources 側への追記のみで、次の項目として分離した。
 - [ ] 試行3の判定結果を knowledge-sources の評価記録（`evaluations/2026-10-27-yori.md`）へ追記する（開始点: 2026-11-10。本リポジトリではなく knowledge-sources への書き込みになるため分離した）。
-- [ ] 取得できなかった公式ページの再確認（発動条件: 取得手段が変わったとき。対象: Manage your Muse subscription と ai.meta.com/muse/ は HTTP 403、research.meta.ai の Muse Wonder 記事はドメインのブロック）。取得できたら台帳の status を更新し、仕様文書へ反映する。
+- [ ] 取得できなかった公式ページの再確認。2026-11-06 にブラウザで再確認し、対象2件は解消した: Manage your Muse subscription は到達・読了（台帳 web-help-sub-manage を更新。本文に料金額・プラン名・利用枠の数値の記載は無い）、ai.meta.com/muse/ は到達・読了（台帳 web-muse-product を更新。FAQ に無料枠と上限到達時の扱いの記載があり、具体的な数値の記載は無い）。残るのは research.meta.ai の Muse Wonder 記事（ドメインのブロック）のみで、発動条件は従来どおり「取得手段が変わったとき」。取得できたら台帳の status を更新し、仕様文書へ反映する。
 
 ## 未決事項・保留
 
