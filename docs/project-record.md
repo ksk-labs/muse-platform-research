@@ -36,6 +36,7 @@
 
 ## 現状（作業履歴と到達点）
 
+- 2026-11-06: Python 契約3ファイル（.python-version（3.12.16）・pyproject.toml・requirements.txt）を、muse-workspace のバンドル ecosystems/python/files/ からバイト同一で取り込んだ。全 .py ファイル2件（scripts/check_line_counts.py・scripts/test_line_counts.py）の import を走査し、標準ライブラリのみであることを確認した。これにより checks の environment ジョブが .python-version を検出するようになり、Python 検証（venv 再現・全 .py の py_compile・pytest）が実行されるようになった。.github/dependabot.yml の pip エントリはコメント例のみだったため、knowledge-sources の前例（2026-11-02）と同じ形で有効エントリ化した。
 - 2026-11-06: release の VM＋API 移行フェーズ2で、未発行22件をまとめて v0.0.10 として発行した（発行コミット b2b80cb5d35a4b7d207369e1a10136dfe74f1b84、タグ v0.0.10 が同コミットを指すことを読み戻しで確認。分類は正規形で patch）。続けて .github/workflows/release.yml を削除した（コミット 7b0b2dd1ce7aa4ca0b17696a0190cf428036c409）。今後の発行は muse-workspace の scripts/release.py のオンデマンド起動が担う。checks 結論は未確認: 対象 run（発行 42187359539・42187357535／削除 42187370516）はいずれも queued のまま（2026-11-06 時点）。ドレイン排他ロックを matt-pocock-research の長時間ドレインが保持し続け、本担当のドレインは待機上限に達して見送った。再開条件: 掃引の切り離しループが queued を処理し次第、結論をこの記録へ追記する（本担当のドレインループは 2026-11-06 に終了し未処理だったため、再開経路は掃引の切り離しループと 2026-11-09 の週次監査での失敗列挙に一本化した）。発行コミットに付いた release ワークフローの run は無料枠枯渇による0ステップ failure（既知の型）で、削除コミット以降は同ワークフロー自体が存在しない。
 - 2026-11-03（第1回）:
   - リポジトリを作成し、脆弱性アラートと自動セキュリティ修正を有効化した。

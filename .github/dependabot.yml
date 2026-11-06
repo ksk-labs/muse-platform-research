@@ -1,6 +1,6 @@
 # Dependabot の設定
 
-# このリポジトリ自体は GitHub Actions の更新だけを対象にする。
+# このリポジトリ自体は GitHub Actions と pip の更新を対象にする。
 # 言語ごとの依存（pip や npm など）は、このファイルを土台に、
 # プロジェクト側のリポジトリで package-ecosystem を追加して使う。
 
@@ -33,3 +33,10 @@ updates:
 #     directory: "/"
 #     schedule:
 #       interval: "weekly"
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
