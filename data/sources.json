@@ -1,6 +1,6 @@
 {
-  "description": "Muse プラットフォーム内部仕様調査の情報源台帳。第1回（2026-11-03）で、柱1のローカル一次情報（~/docs 全29件、システムスキル57件、コネクタ文書75件）と、実行時仕様文1件、実測記録2件を登録した。grade は 1=一次情報（発行主体である Meta／Muse 基盤自身の原文、またはこの環境での実測）のみで構成し、第三者情報は証拠として登録しない（手がかりとして使った場合は仕様文書の注記に留める）。ローカルドキュメントは配備のたびに差し替わるため、各情報源に読み取り時点のファイル更新日時（version）を記録し、仕様文書の記述がどの時点の文書に基づくかを追えるようにしている。スキル・コネクタ文書は第1回では棚卸し（冒頭確認）までで、全文読了は第2回の範囲。 第2系統（2026-11-04）で、Meta 公式の公開 Web ページ（ヘルプセンター、muse.ai 系の製品・規約ページ、公式ブログ・ニュースルーム）35件を追加した。公式 Web ページも発行主体自身の原文であり、一次情報の柱の1つである（従来の『Web 上の情報は第三者』という扱いは、発行主体が Meta と確認できるページについては是正した）。うち2件（Manage your Muse subscription、ai.meta.com の製品ページ）は直接取得が HTTP 403 で失敗し、存在と概要の確認に留まるため status にその旨を明記した。research.meta.ai は取得経路がポリシーでブロックされ、同ドメインの2記事（安全設計の research 版、Muse Wonder）は今回登録していない（未確認としてプロジェクト記録に残す）。 2026-11-04、柱2に公式 SNS を追加し、公式 X アカウント @Muse（https://x.com/Muse）を登録した。公式アカウントの投稿は発行主体自身の表明として一次情報（grade=1）に含めるが、確定仕様ではなく『公開チャンネルでの表明』として区別する。初回の棚卸しは投稿約160件（概数、個別投稿の URL・ID は未取得で日時と要約による記録）。",
-  "updated": "2026-11-04",
+  "description": "Muse プラットフォーム内部仕様調査の情報源台帳。第1回（2026-11-03）で、柱1のローカル一次情報（~/docs 全29件、システムスキル57件、コネクタ文書75件）と、実行時仕様文1件、実測記録2件を登録した。grade は 1=一次情報（発行主体である Meta／Muse 基盤自身の原文、またはこの環境での実測）のみで構成し、第三者情報は証拠として登録しない（手がかりとして使った場合は仕様文書の注記に留める）。ローカルドキュメントは配備のたびに差し替わるため、各情報源に読み取り時点のファイル更新日時（version）を記録し、仕様文書の記述がどの時点の文書に基づくかを追えるようにしている。スキル・コネクタ文書は第1回では棚卸し（冒頭確認）までで、全文読了は第2回の範囲。 第2系統（2026-11-04）で、Meta 公式の公開 Web ページ（ヘルプセンター、muse.ai 系の製品・規約ページ、公式ブログ・ニュースルーム）35件を追加した。公式 Web ページも発行主体自身の原文であり、一次情報の柱の1つである（従来の『Web 上の情報は第三者』という扱いは、発行主体が Meta と確認できるページについては是正した）。うち2件（Manage your Muse subscription、ai.meta.com の製品ページ）は直接取得が HTTP 403 で失敗し、存在と概要の確認に留まるため status にその旨を明記した。research.meta.ai は取得経路がポリシーでブロックされ、同ドメインの2記事（安全設計の research 版、Muse Wonder）は今回登録していない（未確認としてプロジェクト記録に残す）。 2026-11-04、柱2に公式 SNS を追加し、公式 X アカウント @Muse（https://x.com/Muse）を登録した。公式アカウントの投稿は発行主体自身の表明として一次情報（grade=1）に含めるが、確定仕様ではなく『公開チャンネルでの表明』として区別する。初回の棚卸しは投稿約160件（概数、個別投稿の URL・ID は未取得で日時と要約による記録）。 第1回月次鮮度確認（2026-11-15）で、ローカル情報源の差し替え照合、実測の再確認、公式 Web ページ35件の再取得、公式 X @Muse の新着36件の確認を実施した。ローカルは64件の差し替えと18件の新規登録、Web は到達25件で内容の変化なし・10件が取得経路のブロックで未確認、X は Spaces・Voice・Muse 専用メールアドレス等の発表を確認した。詳細はプロジェクト記録の 2026-11-15 の項。",
+  "updated": "2026-11-15",
   "sources": [
     {
       "id": "doc-artifacts",
@@ -21,10 +21,10 @@
       "path": "~/docs/browser.md",
       "domain": "ブラウザ",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-24T02:07:05Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-13T23:31:54Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 5296
+      "size_bytes": 6478
     },
     {
       "id": "doc-calls-texts-notifications",
@@ -45,10 +45,10 @@
       "path": "~/docs/chat-connections.md",
       "domain": "チャット（外部チャネル接続）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-03T19:56:33Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 1986
+      "size_bytes": 2005
     },
     {
       "id": "doc-client-surfaces",
@@ -57,10 +57,10 @@
       "path": "~/docs/client-surfaces.md",
       "domain": "クライアント（アプリ画面と設定）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-30T02:26:44Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-14T01:12:19Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 32582
+      "size_bytes": 33206
     },
     {
       "id": "doc-connectors",
@@ -69,10 +69,10 @@
       "path": "~/docs/connectors.md",
       "domain": "コネクタと資格情報",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-23T00:36:22Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-10T21:00:16Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 10605
+      "size_bytes": 10691
     },
     {
       "id": "doc-data-handling",
@@ -81,10 +81,10 @@
       "path": "~/docs/data-handling.md",
       "domain": "データの取り扱いとプライバシー",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-28T09:23:07Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-10T21:00:16Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 7363
+      "size_bytes": 7559
     },
     {
       "id": "doc-feed",
@@ -129,8 +129,8 @@
       "path": "~/docs/ideas.md",
       "domain": "Ideas",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T09:15:52Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-14T01:12:19Z",
+      "read_at": "2026-11-15",
       "status": "読了",
       "size_bytes": 1220
     },
@@ -141,10 +141,10 @@
       "path": "~/docs/media.md",
       "domain": "メディア生成",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-05T12:07:39Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 4078
+      "size_bytes": 4609
     },
     {
       "id": "doc-memory",
@@ -165,10 +165,10 @@
       "path": "~/docs/muse.md",
       "domain": "基盤全般（製品・モデル・提供形態）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T09:15:57Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-14T01:12:20Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 11853
+      "size_bytes": 12105
     },
     {
       "id": "doc-payments-and-purchases",
@@ -177,10 +177,10 @@
       "path": "~/docs/payments-and-purchases.md",
       "domain": "支払い（Wallet の制限と保護）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-02T10:47:41Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-12T07:59:40Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 4404
+      "size_bytes": 4485
     },
     {
       "id": "doc-privacy-and-credentials",
@@ -189,10 +189,10 @@
       "path": "~/docs/privacy-and-credentials.md",
       "domain": "コネクタと資格情報（資格情報と承認）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-30T02:26:44Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 10554
+      "size_bytes": 10729
     },
     {
       "id": "doc-referrals",
@@ -213,10 +213,10 @@
       "path": "~/docs/scheduling-and-watching.md",
       "domain": "定期実行と見張り（利用者向け説明）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 4232
+      "size_bytes": 4290
     },
     {
       "id": "doc-self_improvement",
@@ -249,10 +249,10 @@
       "path": "~/docs/devices/home_link.md",
       "domain": "デバイス連携（Home Link）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T03:14:30Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-12T22:40:47Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 11204
+      "size_bytes": 14662
     },
     {
       "id": "doc-devices-mac_app",
@@ -261,10 +261,10 @@
       "path": "~/docs/devices/mac_app.md",
       "domain": "デバイス連携（Mac アプリ）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-23T22:11:58Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 5668
+      "size_bytes": 5729
     },
     {
       "id": "doc-devices-tailscale",
@@ -297,10 +297,10 @@
       "path": "~/docs/devices/home_link/integrations/lutron_smart_bridges.md",
       "domain": "デバイス連携（Home Link 統合ガイド）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-11T20:00:20Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 1158
+      "size_bytes": 1584
     },
     {
       "id": "doc-devices-home_link-integrations-shelly_plugs",
@@ -309,10 +309,10 @@
       "path": "~/docs/devices/home_link/integrations/shelly_plugs.md",
       "domain": "デバイス連携（Home Link 統合ガイド）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
-      "status": "部分読了（冒頭と識別節）",
-      "size_bytes": 4471
+      "version": "ファイル更新日時 2026-11-11T04:07:59Z",
+      "read_at": "2026-11-15",
+      "status": "読了",
+      "size_bytes": 5022
     },
     {
       "id": "doc-chat-connections-whatsapp",
@@ -333,10 +333,10 @@
       "path": "~/docs/chat/payments-and-purchases.md",
       "domain": "支払い（チャット内購入の実行手順）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T03:14:33Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-11-13T03:37:49Z",
+      "read_at": "2026-11-15",
       "status": "読了",
-      "size_bytes": 13178
+      "size_bytes": 11917
     },
     {
       "id": "doc-chat-scheduling-and-watching",
@@ -351,6 +351,42 @@
       "size_bytes": 7334
     },
     {
+      "id": "doc-spaces",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Spaces and the sidebar",
+      "path": "~/docs/spaces.md",
+      "domain": "成果物",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-11-13T07:37:11Z",
+      "read_at": "2026-11-15",
+      "status": "読了",
+      "size_bytes": 2460
+    },
+    {
+      "id": "doc-devices-gadget",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Muse Gadgets",
+      "path": "~/docs/devices/gadget.md",
+      "domain": "デバイス連携（Gadget）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-11-10T19:03:16Z",
+      "read_at": "2026-11-15",
+      "status": "読了",
+      "size_bytes": 1498
+    },
+    {
+      "id": "doc-devices-home_link-integrations-home_assistant",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Home Assistant on This VM: Install and Setup Without a Browser",
+      "path": "~/docs/devices/home_link/integrations/home_assistant.md",
+      "domain": "デバイス連携（Home Link 統合ガイド）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-11-11T20:00:20Z",
+      "read_at": "2026-11-15",
+      "status": "読了",
+      "size_bytes": 12795
+    },
+    {
       "id": "skill-advertising-campaigns",
       "kind": "システムスキル",
       "title": "advertising-campaigns: Advertising Campaigns",
@@ -358,9 +394,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6724
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5215
     },
     {
       "id": "skill-app-creation",
@@ -394,9 +430,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3938
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3934
     },
     {
       "id": "skill-custom-connector-setup",
@@ -454,9 +490,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4927
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5265
     },
     {
       "id": "skill-email-management",
@@ -466,9 +502,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6249
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6592
     },
     {
       "id": "skill-event-tickets",
@@ -514,9 +550,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4441
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4506
     },
     {
       "id": "skill-flight-booking",
@@ -526,9 +562,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3323
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4929
     },
     {
       "id": "skill-flight-tracking",
@@ -574,9 +610,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4692
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9505
     },
     {
       "id": "skill-goals",
@@ -598,9 +634,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5654
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6204
     },
     {
       "id": "skill-health-review",
@@ -646,9 +682,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4874
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5267
     },
     {
       "id": "skill-image-search",
@@ -694,9 +730,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5591
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5886
     },
     {
       "id": "skill-media-library",
@@ -730,9 +766,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6263
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6415
     },
     {
       "id": "skill-mortgage-comparison",
@@ -766,9 +802,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 10848
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 10618
     },
     {
       "id": "skill-muse_db",
@@ -814,9 +850,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2824
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3062
     },
     {
       "id": "skill-scheduling",
@@ -826,9 +862,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6104
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6100
     },
     {
       "id": "skill-self-awareness",
@@ -850,9 +886,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2617
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4546
     },
     {
       "id": "skill-shopping",
@@ -862,9 +898,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 33919
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 42013
     },
     {
       "id": "skill-smb-product-shots",
@@ -886,9 +922,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5394
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5883
     },
     {
       "id": "skill-social-publishing",
@@ -898,9 +934,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6601
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6966
     },
     {
       "id": "skill-spoken-audio",
@@ -910,9 +946,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3199
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3321
     },
     {
       "id": "skill-store-operations",
@@ -994,9 +1030,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8093
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9257
     },
     {
       "id": "skill-wearables-comms",
@@ -1006,9 +1042,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 10702
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 12064
     },
     {
       "id": "skill-wide-research",
@@ -1018,9 +1054,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2126
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 2837
     },
     {
       "id": "skill-workout-planning",
@@ -1035,6 +1071,18 @@
       "size_bytes": 4214
     },
     {
+      "id": "skill-transcribe-recordings",
+      "kind": "システムスキル",
+      "title": "transcribe-recordings: Transcribe Recordings",
+      "path": "/opt/muse/skills/transcribe-recordings/SKILL.md",
+      "domain": "スキル（作業手順の正本）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3003
+    },
+    {
       "id": "conn-agoda",
       "kind": "コネクタ文書",
       "title": "Agoda",
@@ -1042,9 +1090,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2695
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3158
     },
     {
       "id": "conn-apple_healthkit",
@@ -1126,9 +1174,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 16479
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 16803
     },
     {
       "id": "conn-evernote",
@@ -1150,9 +1198,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 16590
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 19551
     },
     {
       "id": "conn-facebook_cli",
@@ -1162,9 +1210,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 14615
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 20783
     },
     {
       "id": "conn-figma",
@@ -1186,9 +1234,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7219
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 7008
     },
     {
       "id": "conn-function_health",
@@ -1222,9 +1270,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4908
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5860
     },
     {
       "id": "conn-gmail",
@@ -1234,9 +1282,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 18105
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 18181
     },
     {
       "id": "conn-google_calendar",
@@ -1342,9 +1390,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5595
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6461
     },
     {
       "id": "conn-granola",
@@ -1390,9 +1438,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3055
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9235
     },
     {
       "id": "conn-instacart",
@@ -1402,9 +1450,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 11042
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 10993
     },
     {
       "id": "conn-instagram",
@@ -1414,9 +1462,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 28631
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 32661
     },
     {
       "id": "conn-instagram_messages",
@@ -1426,9 +1474,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7708
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 7717
     },
     {
       "id": "conn-klaviyo",
@@ -1438,9 +1486,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5369
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6243
     },
     {
       "id": "conn-linear",
@@ -1474,9 +1522,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 23536
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 29052
     },
     {
       "id": "conn-meta_ads",
@@ -1486,9 +1534,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 19467
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 18630
     },
     {
       "id": "conn-meta_catalog_search",
@@ -1498,9 +1546,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 15988
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 17407
     },
     {
       "id": "conn-moneyforward_me",
@@ -1522,9 +1570,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 11269
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 11732
     },
     {
       "id": "conn-notion",
@@ -1534,9 +1582,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2822
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 3980
     },
     {
       "id": "conn-onepassword",
@@ -1558,9 +1606,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8225
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 8779
     },
     {
       "id": "conn-outlook_calendar",
@@ -1666,9 +1714,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6954
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 11338
     },
     {
       "id": "conn-readwise_mcp",
@@ -1714,9 +1762,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5701
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5547
     },
     {
       "id": "conn-shopback_mcp",
@@ -1726,9 +1774,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8651
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9028
     },
     {
       "id": "conn-shopify-ucp",
@@ -1738,8 +1786,8 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
+      "read_at": "2026-11-15",
+      "status": "消滅（2026-11-15 確認。ディレクトリごと存在しない。後継 conn-ucp へ統合。旧本文は残存せず、Shopify 専用だったかは未確認）",
       "size_bytes": 2610
     },
     {
@@ -1750,9 +1798,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7312
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 7304
     },
     {
       "id": "conn-slack",
@@ -1774,9 +1822,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 10904
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 14593
     },
     {
       "id": "conn-stripe-link",
@@ -1786,9 +1834,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8906
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9026
     },
     {
       "id": "conn-stripe",
@@ -1834,9 +1882,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 10881
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 15896
     },
     {
       "id": "conn-threads_messages",
@@ -1935,6 +1983,174 @@
       "size_bytes": 3714
     },
     {
+      "id": "conn-argos",
+      "kind": "コネクタ文書",
+      "title": "Argos",
+      "path": "/opt/hatch/connectors/argos/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4123
+    },
+    {
+      "id": "conn-cult-beauty",
+      "kind": "コネクタ文書",
+      "title": "CULT BEAUTY",
+      "path": "/opt/hatch/connectors/cult_beauty/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4817
+    },
+    {
+      "id": "conn-debenhams",
+      "kind": "コネクタ文書",
+      "title": "Debenhams",
+      "path": "/opt/hatch/connectors/debenhams/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 7944
+    },
+    {
+      "id": "conn-despegar",
+      "kind": "コネクタ文書",
+      "title": "Despegar",
+      "path": "/opt/hatch/connectors/despegar/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 13011
+    },
+    {
+      "id": "conn-grab-mcp",
+      "kind": "コネクタ文書",
+      "title": "Grab",
+      "path": "/opt/hatch/connectors/grab_mcp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 6780
+    },
+    {
+      "id": "conn-justpark",
+      "kind": "コネクタ文書",
+      "title": "JustPark",
+      "path": "/opt/hatch/connectors/justpark/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 10282
+    },
+    {
+      "id": "conn-kavak",
+      "kind": "コネクタ文書",
+      "title": "Kavak",
+      "path": "/opt/hatch/connectors/kavak/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4441
+    },
+    {
+      "id": "conn-lookfantastic",
+      "kind": "コネクタ文書",
+      "title": "LOOKFANTASTIC",
+      "path": "/opt/hatch/connectors/lookfantastic/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4844
+    },
+    {
+      "id": "conn-myprotein",
+      "kind": "コネクタ文書",
+      "title": "MYPROTEIN",
+      "path": "/opt/hatch/connectors/myprotein/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 4785
+    },
+    {
+      "id": "conn-paypal",
+      "kind": "コネクタ文書",
+      "title": "PayPal",
+      "path": "/opt/hatch/connectors/paypal/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 1182
+    },
+    {
+      "id": "conn-poppy",
+      "kind": "コネクタ文書",
+      "title": "Personal Agent Protocol",
+      "path": "/opt/hatch/connectors/poppy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 5924
+    },
+    {
+      "id": "conn-rappi-mcp",
+      "kind": "コネクタ文書",
+      "title": "Rappi",
+      "path": "/opt/hatch/connectors/rappi_mcp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 9215
+    },
+    {
+      "id": "conn-uber-courier",
+      "kind": "コネクタ文書",
+      "title": "Uber Courier",
+      "path": "/opt/hatch/connectors/uber_courier/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 12770
+    },
+    {
+      "id": "conn-ucp",
+      "kind": "コネクタ文書",
+      "title": "UCP",
+      "path": "/opt/hatch/connectors/ucp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-11-15",
+      "status": "全文読了",
+      "size_bytes": 2515
+    },
+    {
       "id": "runtime-context",
       "kind": "実行時仕様文",
       "title": "エージェント実行時にランタイムから渡される仕様文（ツール名前空間の説明、サブエージェント委譲・Cron・hook・成果物の運用仕様）",
@@ -1952,9 +2168,9 @@
       "path": "（2026-11-03 の出所ガード予防形の調査で実測。根拠は ~/docs/chat/scheduling-and-watching.md の記述と hook ランタイムの終端判定が silent／wake のみであること）",
       "domain": "定期実行と見張り",
       "grade": 1,
-      "version": "実測日 2026-11-03",
-      "read_at": "2026-11-03",
-      "status": "実測済み（証拠として記録）"
+      "version": "実測日 2026-11-03（2026-11-15 の月次確認で文書照合により再確認）",
+      "read_at": "2026-11-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で再確認：~/docs 全文に veto の言及は無く、scheduling-and-watching.md の実質変更も無いため、結果に変化なし。"
     },
     {
       "id": "meas-2026-11-03-hook-cron-namespace",
@@ -1964,8 +2180,8 @@
       "domain": "定期実行と見張り",
       "grade": 1,
       "version": "実測日 2026-11-03",
-      "read_at": "2026-11-03",
-      "status": "実測済み（証拠として記録）"
+      "read_at": "2026-11-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（hook 実行環境での検証手段がこの実行には無い）。autofix-queue-watch は引き続き wake 経由でメインを起こす運用であり、反証は無い。"
     },
     {
       "id": "web-help-top",
@@ -1974,9 +2190,9 @@
       "path": "https://www.meta.com/ja-jp/help/superintelligence/1303670544995562/",
       "domain": "基盤全般（ヘルプセンターのカテゴリ構成）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了（カテゴリ構成の列挙に使用。本文抽出では記事リンクのタイトルが一部のみのため、個別記事は検索と記事間リンクで補って列挙した）"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了（カテゴリ構成の列挙に使用。本文抽出では記事リンクのタイトルが一部のみのため、個別記事は検索と記事間リンクで補って列挙した） 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-get-started",
@@ -1985,9 +2201,9 @@
       "path": "https://www.meta.com/ja-jp/help/superintelligence/1331373868832401/",
       "domain": "基盤全般（開始手順・チャット・リマインダー）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-skills",
@@ -1996,9 +2212,9 @@
       "path": "https://www.meta.com/help/superintelligence/2797651547267109/",
       "domain": "スキル（組み込み能力の利用者向け説明）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-guidance-approval",
@@ -2007,9 +2223,9 @@
       "path": "https://www.meta.com/help/superintelligence/1385290430137537/",
       "domain": "承認と権限（Permissions、承認の選択肢、Activity log）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-connectors",
@@ -2018,9 +2234,9 @@
       "path": "https://www.meta.com/help/superintelligence/1687253048996149/",
       "domain": "コネクタと資格情報（接続・切断、カスタムコネクタ）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-browsing",
@@ -2029,9 +2245,9 @@
       "path": "https://www.meta.com/help/superintelligence/2124746764949121/",
       "domain": "ブラウザ（Secure Credentials Store、引き継ぎ操作）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-artifacts",
@@ -2040,9 +2256,9 @@
       "path": "https://www.meta.com/help/superintelligence/2074655449783957/",
       "domain": "成果物（対応ファイル種別、Library）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-manage-data",
@@ -2051,9 +2267,9 @@
       "path": "https://www.meta.com/help/superintelligence/2225571704857152/",
       "domain": "メモリとファイル（データ管理、エクスポート、Reset、forget）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-privacy-safety",
@@ -2062,9 +2278,9 @@
       "path": "https://www.meta.com/help/superintelligence/1047255454427887/",
       "domain": "基盤全般（VM、プライバシー、安全、プロンプトインジェクション対策）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-reminders",
@@ -2073,9 +2289,9 @@
       "path": "https://www.meta.com/help/superintelligence/1484325780075655/",
       "domain": "定期実行と見張り（リマインダーと定期タスクの利用者向け仕様）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-mac",
@@ -2084,9 +2300,9 @@
       "path": "https://www.meta.com/help/superintelligence/1126304576638594/",
       "domain": "デバイス連携（Mac アプリの権限モデル）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-payments",
@@ -2095,9 +2311,9 @@
       "path": "https://www.meta.com/help/superintelligence/1436362127544482/",
       "domain": "支払い（購入は常に事前承認、Link by Stripe）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-customize",
@@ -2106,9 +2322,9 @@
       "path": "https://www.meta.com/help/superintelligence/995796179982326/",
       "domain": "メモリとファイル（カスタマイズ、メモリのインポート）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-non-users",
@@ -2117,9 +2333,9 @@
       "path": "https://www.meta.com/help/superintelligence/4532990443643263/",
       "domain": "基盤全般（非利用者の情報、AI 電話のオプトアウト）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-ai-glasses",
@@ -2128,9 +2344,9 @@
       "path": "https://www.meta.com/help/ai-glasses/1391796469223757/",
       "domain": "デバイス連携（AI グラス版 Muse、ベータ）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-about",
@@ -2139,9 +2355,9 @@
       "path": "https://www.meta.com/help/subscriptions/1021145227643680/",
       "domain": "支払い（プラン価格と週次トークン量、資格要件）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-subscribe",
@@ -2150,9 +2366,9 @@
       "path": "https://www.meta.com/help/subscriptions/1627861775532967/",
       "domain": "支払い（購読手順）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-cancel",
@@ -2161,9 +2377,9 @@
       "path": "https://www.meta.com/help/subscriptions/1348439670603568/",
       "domain": "支払い（解約の扱い、返金なし）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-tokens",
@@ -2172,9 +2388,9 @@
       "path": "https://www.meta.com/help/subscriptions/28153473374286914/",
       "domain": "支払い（追加トークン、無期限・繰越なし）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-manage",
@@ -2183,9 +2399,9 @@
       "path": "https://www.meta.com/help/subscriptions/28510110068583598/",
       "domain": "支払い（購読の表示・支払い方法・解約への導線）",
       "grade": 1,
-      "version": "再確認 2026-11-06（ブラウザで到達し本文を読了。日本語版 https://www.meta.com/ja-jp/help/subscriptions/28510110068583598/ へリダイレクトされ、ページ表示の更新表記は「7週間前」。初回取得日 2026-11-04 は直接取得が HTTP 403 で失敗していた）",
-      "read_at": "2026-11-06",
-      "status": "読了（2026-11-06 にブラウザで再確認。主題は購読の詳細確認方法・支払い方法の管理・キャンセル方法で、具体的な料金額・プラン名・利用枠の数値の記載は無い）"
+      "version": "再確認 2026-11-15（browser.open で直接到達し本文を読了。ページ内に更新日表記なし。2026-11-06 のブラウザ読了時は表示上の更新表記が「7週間前」）",
+      "read_at": "2026-11-15",
+      "status": "読了（2026-11-06 にブラウザで再確認。主題は購読の詳細確認方法・支払い方法の管理・キャンセル方法で、具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認では browser.open で直接到達できた（前回 2026-11-04 は直接取得が HTTP 403 で失敗）。内容の変化なし。"
     },
     {
       "id": "web-help-sub-billing",
@@ -2194,9 +2410,9 @@
       "path": "https://www.meta.com/help/subscriptions/2534285893740819/",
       "domain": "支払い（Meta サブスクリプション共通の請求規則。Muse を対象製品に含む）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-help-sub-troubleshoot",
@@ -2205,9 +2421,9 @@
       "path": "https://www.meta.com/help/subscriptions/4472379576332262/",
       "domain": "支払い（Meta サブスクリプション共通の支払い障害対応。Muse を対象製品に含む）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に更新日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。なお本文には次回請求の24時間前までの解約期限の記述がある（前回の全文記録が無いため新規追加かは不明）。"
     },
     {
       "id": "web-muse-product",
@@ -2216,9 +2432,9 @@
       "path": "https://ai.meta.com/muse/",
       "domain": "基盤全般（製品ページ）",
       "grade": 1,
-      "version": "再確認 2026-11-06（ブラウザで到達し本文を読了。初回取得日 2026-11-04 は直接取得が HTTP 403 で失敗していた）",
-      "read_at": "2026-11-06",
-      "status": "読了（2026-11-06 にブラウザで再確認。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載がある。具体的な料金額・プラン名・利用枠の数値の記載は無い）"
+      "version": "再確認 2026-11-15（browser.open で到達し本文を読了。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載あり。具体的な料金額・プラン名・利用枠の数値の記載は無い）",
+      "read_at": "2026-11-15",
+      "status": "読了（2026-11-06 にブラウザで再確認。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載がある。具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-muse-join",
@@ -2229,7 +2445,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了（取得できた本文はアプリへの導線のみで、仕様の記述は含まれなかった）"
+      "status": "読了（取得できた本文はアプリへの導線のみで、仕様の記述は含まれなかった） 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-muse-business",
@@ -2240,7 +2456,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-muse-terms",
@@ -2251,7 +2467,7 @@
       "grade": 1,
       "version": "Last updated: September 8, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-muse-privacy",
@@ -2262,7 +2478,7 @@
       "grade": 1,
       "version": "Effective September 17, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-muse-device-terms",
@@ -2273,7 +2489,7 @@
       "grade": 1,
       "version": "Effective September 22, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-muse-connector-terms",
@@ -2284,7 +2500,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-gadgets-home-link",
@@ -2295,7 +2511,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-gadgets-sdk-terms",
@@ -2306,7 +2522,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-introducing-designed",
@@ -2317,7 +2533,7 @@
       "grade": 1,
       "version": "Published: 2026-09-08（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-security-built-safety",
@@ -2328,7 +2544,7 @@
       "grade": 1,
       "version": "Published: 2026-09-08（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
     },
     {
       "id": "web-newsroom-introducing",
@@ -2337,9 +2553,9 @@
       "path": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "domain": "基盤全般（発表、Secure VM、提供開始時の提供地域と価格方針）",
       "grade": 1,
-      "version": "Published: 2026-09-08（取得日 2026-11-04）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "Published: 2026-09-08（取得日 2026-11-15）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "web-ai-meta-muse-spark",
@@ -2348,9 +2564,9 @@
       "path": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
       "domain": "基盤全般（モデル Muse Spark。対象は meta.ai／Meta AI アプリであり、エージェント製品 Muse そのものの仕様ではない）",
       "grade": 1,
-      "version": "取得日 2026-11-04（ページ内に発行日表記なし）",
-      "read_at": "2026-11-04",
-      "status": "読了"
+      "version": "取得日 2026-11-15（ページ内に発行日表記なし）",
+      "read_at": "2026-11-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
     },
     {
       "id": "sns-x-muse-official",
@@ -2359,9 +2575,9 @@
       "path": "https://x.com/Muse",
       "domain": "基盤全般（公式チャンネルでの発表・利用例・機能紹介。確定仕様ではなく『公開チャンネルでの表明』として扱う）",
       "grade": 1,
-      "version": "棚卸し実施 2026-11-04（確認した投稿の範囲は 2026-09-09〜2026-11-03）",
-      "read_at": "2026-11-04",
-      "status": "棚卸し済み（過去投稿の遡行）。同一性の確認根拠: x.com/Muse、表示名 Muse、認証バッジあり、自己紹介『Your personal AI agent that gets things done.』、リンク muse.ai、固定投稿が『Introducing Muse, your personal AI agent from Meta』（9月9日表示）。2026-11-04 確認時点でフォロワー10.1万、投稿508件。確認は @muse_ksk のサインイン済みブラウザで実施し、同アカウントからフォロー済み（フォロー以外の操作なし）。棚卸し範囲: 『ポスト』タブを 2026-11-03 から 2026-09-09（ローンチ、米国時間9月8日相当）まで遡行し約160件を確認した。限界: 件数は概数であり、個別投稿の URL・ID は一覧表示から一括取得できなかったため、日時と要約で記録した。所見は仕様文書の詳細編 第14節"
+      "version": "棚卸し実施 2026-11-04（確認した投稿の範囲は 2026-09-09〜2026-11-03）。月次確認 2026-11-15（確認した投稿の範囲は 2026-11-06〜2026-11-14、36件、個別投稿の URL・ID を取得済み）",
+      "read_at": "2026-11-15",
+      "status": "棚卸し済み（過去投稿の遡行）。同一性の確認根拠: x.com/Muse、表示名 Muse、認証バッジあり、自己紹介『Your personal AI agent that gets things done.』、リンク muse.ai、固定投稿が『Introducing Muse, your personal AI agent from Meta』（9月9日表示）。2026-11-04 確認時点でフォロワー10.1万、投稿508件。確認は @muse_ksk のサインイン済みブラウザで実施し、同アカウントからフォロー済み（フォロー以外の操作なし）。棚卸し範囲: 『ポスト』タブを 2026-11-03 から 2026-09-09（ローンチ、米国時間9月8日相当）まで遡行し約160件を確認した。限界: 件数は概数であり、個別投稿の URL・ID は一覧表示から一括取得できなかったため、日時と要約で記録した。所見は仕様文書の詳細編 第14節 月次確認 2026-11-15: 2026-11-06〜2026-11-14 の新着36件を確認（発表7、機能紹介4、利用例22、その他3）。個別投稿の URL・ID を取得済み。所見は仕様文書の詳細編 第14節。"
     },
     {
       "id": "meas-2026-11-06-subagent-concurrency",
@@ -2371,8 +2587,8 @@
       "domain": "エージェントと委譲",
       "grade": 1,
       "version": "実測日 2026-11-06",
-      "read_at": "2026-11-06",
-      "status": "実測済み（証拠として記録）"
+      "read_at": "2026-11-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で小バッチの部分再確認：調査4件＋探査4件＝8件が同時に受理・完走し、拒否は無かった。「少なくとも16件」の結論に反証は無い（16件までの再実証ではない）。"
     },
     {
       "id": "meas-2026-11-06-hook-polling-minimum",
@@ -2383,7 +2599,7 @@
       "grade": 1,
       "version": "実測日 2026-11-06",
       "read_at": "2026-11-06",
-      "status": "実測済み（証拠として記録）"
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験用 hook の作成・スキーマ検証の手段がこの実行には無い）。元の実測記録を維持する。"
     },
     {
       "id": "meas-2026-11-06-cron-run-overlap",
@@ -2394,7 +2610,7 @@
       "grade": 1,
       "version": "実測日 2026-11-06",
       "read_at": "2026-11-06",
-      "status": "実測済み（証拠として記録）"
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験ジョブの再作成は行わず）。元の実測記録を維持する。"
     }
   ]
 }
