@@ -82,7 +82,7 @@
   - 公式 Web ページ: 到達25件は価格・トークン量等の仕様値に変化なし（電話回数 Power 1日10回・Maximum 1日20回等の現行値を詳細編第13節へ補足）。muse.ai 系10件は取得経路のブロック（control_plane_destination_blocked）で今回も到達できず、内容の変化は未確認。
   - 公式 X: 2026-11-15〜2026-12-15 の新着87件を確認（発表24、機能紹介15、利用例7、その他41）。個別投稿の URL・ID を取得済み。仕様に関わる表明は提供地域の拡大（豪・英・ブラジル・EU・スイス・香港・中東6か国・北欧等・韓国・NZ・台湾）、Muse Charm 発表・販売開始（2026-12-08）、Apple CarPlay 対応、Instagram／Messenger／Facebook での利用、Walmart・DoorDash／Grubhub コネクター追加、ビジネスコネクター拡充。詳細は詳細編 第14節。
   - 未確認の差分として残るもの: 旧版の写しが無いため、縮小した文書（calls-texts-notifications、spaces、feed、chat/payments-and-purchases 等）の削除内容そのものは特定できない。ただし chat/payments-and-purchases.md については、詳細編第10節の引用内容（カート確認範囲、結果不明時の約10分／約30分確認）が現行版に残ることを確認し、定期タスク例外の出典は payments-and-purchases.md／privacy-and-credentials.md 側が主であることを特定したため、前回からの未特定項目は「削除内容自体は不明だが仕様文書の正確さへの影響なし」として閉じる。コネクタの references/*.md 113件（23コネクタ）とスキル付属ファイル、proactive-work の足場13ファイルは台帳対象外のままとし、登録範囲の判断は次のアクションに残す。条件分岐マーカーの評価主体と適用条件の確認方法は未確認。
-  - プッシュと Actions の結果: 後述のとおり（本項の追記後に実施し、結果をこの項へ追記する）。
+  - プッシュと Actions の結果: PR #4（head `5e20672627b7102d733fd5dbdaf33aae1b173bc9`、独立レビュー合格記録あり）の checks は run 49531543097 が success（push 分 run 49531532241 は cancelled で、同一 head の重複 run の取消し）。exec 基盤障害で確認が遅れたが、2026-12-21 に API で結論を確認し PR #4 をマージした（マージコミット `8c6500da520c6a00d24ed7a070af59906e58ab53`）。CR-525 の残作業はこれで完了。
 
 ## 次のアクション
 
