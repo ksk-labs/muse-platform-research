@@ -1,6 +1,6 @@
 {
-  "description": "Muse プラットフォーム内部仕様調査の情報源台帳。第1回（2026-11-03）で、柱1のローカル一次情報（~/docs 全29件、システムスキル57件、コネクタ文書75件）と、実行時仕様文1件、実測記録2件を登録した。grade は 1=一次情報（発行主体である Meta／Muse 基盤自身の原文、またはこの環境での実測）のみで構成し、第三者情報は証拠として登録しない（手がかりとして使った場合は仕様文書の注記に留める）。ローカルドキュメントは配備のたびに差し替わるため、各情報源に読み取り時点のファイル更新日時（version）を記録し、仕様文書の記述がどの時点の文書に基づくかを追えるようにしている。スキル・コネクタ文書は第1回では棚卸し（冒頭確認）までで、全文読了は第2回の範囲。 第2系統（2026-11-04）で、Meta 公式の公開 Web ページ（ヘルプセンター、muse.ai 系の製品・規約ページ、公式ブログ・ニュースルーム）35件を追加した。公式 Web ページも発行主体自身の原文であり、一次情報の柱の1つである（従来の『Web 上の情報は第三者』という扱いは、発行主体が Meta と確認できるページについては是正した）。うち2件（Manage your Muse subscription、ai.meta.com の製品ページ）は直接取得が HTTP 403 で失敗し、存在と概要の確認に留まるため status にその旨を明記した。research.meta.ai は取得経路がポリシーでブロックされ、同ドメインの2記事（安全設計の research 版、Muse Wonder）は今回登録していない（未確認としてプロジェクト記録に残す）。 2026-11-04、柱2に公式 SNS を追加し、公式 X アカウント @Muse（https://x.com/Muse）を登録した。公式アカウントの投稿は発行主体自身の表明として一次情報（grade=1）に含めるが、確定仕様ではなく『公開チャンネルでの表明』として区別する。初回の棚卸しは投稿約160件（概数、個別投稿の URL・ID は未取得で日時と要約による記録）。 第1回月次鮮度確認（2026-11-15）で、ローカル情報源の差し替え照合、実測の再確認、公式 Web ページ35件の再取得、公式 X @Muse の新着36件の確認を実施した。ローカルは64件の差し替えと18件の新規登録、Web は到達25件で内容の変化なし・10件が取得経路のブロックで未確認、X は Spaces・Voice・Muse 専用メールアドレス等の発表を確認した。詳細はプロジェクト記録の 2026-11-15 の項。",
-  "updated": "2026-11-15",
+  "description": "Muse プラットフォーム内部仕様調査の情報源台帳。第1回（2026-11-03）で、柱1のローカル一次情報（~/docs 全29件、システムスキル57件、コネクタ文書75件）と、実行時仕様文1件、実測記録2件を登録した。grade は 1=一次情報（発行主体である Meta／Muse 基盤自身の原文、またはこの環境での実測）のみで構成し、第三者情報は証拠として登録しない（手がかりとして使った場合は仕様文書の注記に留める）。ローカルドキュメントは配備のたびに差し替わるため、各情報源に読み取り時点のファイル更新日時（version）を記録し、仕様文書の記述がどの時点の文書に基づくかを追えるようにしている。スキル・コネクタ文書は第1回では棚卸し（冒頭確認）までで、全文読了は第2回の範囲。 第2系統（2026-11-04）で、Meta 公式の公開 Web ページ（ヘルプセンター、muse.ai 系の製品・規約ページ、公式ブログ・ニュースルーム）35件を追加した。公式 Web ページも発行主体自身の原文であり、一次情報の柱の1つである（従来の『Web 上の情報は第三者』という扱いは、発行主体が Meta と確認できるページについては是正した）。うち2件（Manage your Muse subscription、ai.meta.com の製品ページ）は直接取得が HTTP 403 で失敗し、存在と概要の確認に留まるため status にその旨を明記した。research.meta.ai は取得経路がポリシーでブロックされ、同ドメインの2記事（安全設計の research 版、Muse Wonder）は今回登録していない（未確認としてプロジェクト記録に残す）。 2026-11-04、柱2に公式 SNS を追加し、公式 X アカウント @Muse（https://x.com/Muse）を登録した。公式アカウントの投稿は発行主体自身の表明として一次情報（grade=1）に含めるが、確定仕様ではなく『公開チャンネルでの表明』として区別する。初回の棚卸しは投稿約160件（概数、個別投稿の URL・ID は未取得で日時と要約による記録）。 第1回月次鮮度確認（2026-11-15）で、ローカル情報源の差し替え照合、実測の再確認、公式 Web ページ35件の再取得、公式 X @Muse の新着36件の確認を実施した。ローカルは64件の差し替えと18件の新規登録、Web は到達25件で内容の変化なし・10件が取得経路のブロックで未確認、X は Spaces・Voice・Muse 専用メールアドレス等の発表を確認した。詳細はプロジェクト記録の 2026-11-15 の項。 第2回月次鮮度確認（2026-12-15）で、ローカル情報源の差し替え照合（変更139件、新規270件、消滅4件）、実測5件の再確認、公式 Web ページ35件の再取得（到達25件、muse.ai 系10件は取得経路ブロックで未確認）、公式 X @Muse の新着87件の確認を実施した。提供地域の大幅拡大、地域別規制対応文書の新設、条件分岐マーカー、購入事前承認の明文化、新規コネクタ258件の登録等を確認した。詳細はプロジェクト記録の 2026-12-15 の項。",
+  "updated": "2026-12-15",
   "sources": [
     {
       "id": "doc-artifacts",
@@ -9,10 +9,10 @@
       "path": "~/docs/artifacts.md",
       "domain": "成果物",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-02T10:47:41Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 2769
+      "size_bytes": 3312
     },
     {
       "id": "doc-browser",
@@ -21,10 +21,10 @@
       "path": "~/docs/browser.md",
       "domain": "ブラウザ",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-13T23:31:54Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 6478
+      "size_bytes": 7617
     },
     {
       "id": "doc-calls-texts-notifications",
@@ -33,10 +33,10 @@
       "path": "~/docs/calls-texts-notifications.md",
       "domain": "チャットと通知（通話・テキスト・通知）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T09:15:52Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 9952
+      "size_bytes": 8021
     },
     {
       "id": "doc-chat-connections",
@@ -45,10 +45,10 @@
       "path": "~/docs/chat-connections.md",
       "domain": "チャット（外部チャネル接続）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-03T19:56:33Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 2005
+      "size_bytes": 2032
     },
     {
       "id": "doc-client-surfaces",
@@ -57,10 +57,10 @@
       "path": "~/docs/client-surfaces.md",
       "domain": "クライアント（アプリ画面と設定）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-14T01:12:19Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 33206
+      "size_bytes": 36106
     },
     {
       "id": "doc-connectors",
@@ -69,10 +69,10 @@
       "path": "~/docs/connectors.md",
       "domain": "コネクタと資格情報",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-10T21:00:16Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 10691
+      "size_bytes": 13497
     },
     {
       "id": "doc-data-handling",
@@ -81,10 +81,10 @@
       "path": "~/docs/data-handling.md",
       "domain": "データの取り扱いとプライバシー",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-10T21:00:16Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 7559
+      "size_bytes": 7696
     },
     {
       "id": "doc-feed",
@@ -93,10 +93,10 @@
       "path": "~/docs/feed.md",
       "domain": "Feed",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 6528
+      "size_bytes": 6152
     },
     {
       "id": "doc-files-and-library",
@@ -105,10 +105,10 @@
       "path": "~/docs/files-and-library.md",
       "domain": "メモリとファイル（ファイルと Library）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-28T09:23:07Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 6722
+      "size_bytes": 7553
     },
     {
       "id": "doc-goals",
@@ -117,10 +117,10 @@
       "path": "~/docs/goals.md",
       "domain": "Goals",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 2133
+      "size_bytes": 2096
     },
     {
       "id": "doc-ideas",
@@ -129,10 +129,10 @@
       "path": "~/docs/ideas.md",
       "domain": "Ideas",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-14T01:12:19Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T11:05:23Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 1220
+      "size_bytes": 1558
     },
     {
       "id": "doc-media",
@@ -141,10 +141,10 @@
       "path": "~/docs/media.md",
       "domain": "メディア生成",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-05T12:07:39Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 4609
+      "size_bytes": 4627
     },
     {
       "id": "doc-memory",
@@ -153,10 +153,10 @@
       "path": "~/docs/memory.md",
       "domain": "メモリとファイル（メモリ）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-13T03:40:28Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 1771
+      "size_bytes": 1846
     },
     {
       "id": "doc-muse",
@@ -165,10 +165,10 @@
       "path": "~/docs/muse.md",
       "domain": "基盤全般（製品・モデル・提供形態）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-14T01:12:20Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T11:05:26Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 12105
+      "size_bytes": 12843
     },
     {
       "id": "doc-payments-and-purchases",
@@ -177,10 +177,10 @@
       "path": "~/docs/payments-and-purchases.md",
       "domain": "支払い（Wallet の制限と保護）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-12T07:59:40Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 4485
+      "size_bytes": 5709
     },
     {
       "id": "doc-privacy-and-credentials",
@@ -189,10 +189,10 @@
       "path": "~/docs/privacy-and-credentials.md",
       "domain": "コネクタと資格情報（資格情報と承認）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 10729
+      "size_bytes": 12056
     },
     {
       "id": "doc-referrals",
@@ -201,10 +201,10 @@
       "path": "~/docs/referrals.md",
       "domain": "紹介と招待コード",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 3420
+      "size_bytes": 3564
     },
     {
       "id": "doc-scheduling-and-watching",
@@ -213,10 +213,10 @@
       "path": "~/docs/scheduling-and-watching.md",
       "domain": "定期実行と見張り（利用者向け説明）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 4290
+      "size_bytes": 5191
     },
     {
       "id": "doc-self_improvement",
@@ -225,10 +225,10 @@
       "path": "~/docs/self_improvement.md",
       "domain": "自己改善（背景処理）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-13T03:40:28Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 3292
+      "size_bytes": 4319
     },
     {
       "id": "doc-voice",
@@ -237,10 +237,10 @@
       "path": "~/docs/voice.md",
       "domain": "音声",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-23T00:36:24Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:54Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 574
+      "size_bytes": 711
     },
     {
       "id": "doc-devices-home_link",
@@ -249,10 +249,10 @@
       "path": "~/docs/devices/home_link.md",
       "domain": "デバイス連携（Home Link）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-12T22:40:47Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-12T00:59:54Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 14662
+      "size_bytes": 14803
     },
     {
       "id": "doc-devices-mac_app",
@@ -261,10 +261,10 @@
       "path": "~/docs/devices/mac_app.md",
       "domain": "デバイス連携（Mac アプリ）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-11T22:11:47Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 5729
+      "size_bytes": 6028
     },
     {
       "id": "doc-devices-tailscale",
@@ -273,10 +273,10 @@
       "path": "~/docs/devices/tailscale.md",
       "domain": "デバイス連携（Tailscale）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:16Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-12T00:59:54Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 5229
+      "size_bytes": 6368
     },
     {
       "id": "doc-devices-home_link-integrations-brother_printers",
@@ -321,10 +321,10 @@
       "path": "~/docs/chat-connections/whatsapp.md",
       "domain": "チャット（外部チャネル接続）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-28T09:23:10Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:55Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 4051
+      "size_bytes": 4150
     },
     {
       "id": "doc-chat-payments-and-purchases",
@@ -333,10 +333,10 @@
       "path": "~/docs/chat/payments-and-purchases.md",
       "domain": "支払い（チャット内購入の実行手順）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-13T03:37:49Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-14T12:20:53Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 11917
+      "size_bytes": 11510
     },
     {
       "id": "doc-chat-scheduling-and-watching",
@@ -345,10 +345,10 @@
       "path": "~/docs/chat/scheduling-and-watching.md",
       "domain": "定期実行と見張り（エージェント向け運用仕様）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-10-22T04:26:22Z",
-      "read_at": "2026-11-03",
+      "version": "ファイル更新日時 2026-12-15T05:10:55Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 7334
+      "size_bytes": 7439
     },
     {
       "id": "doc-spaces",
@@ -357,10 +357,10 @@
       "path": "~/docs/spaces.md",
       "domain": "成果物",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-13T07:37:11Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-12-15T05:10:55Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 2460
+      "size_bytes": 1539
     },
     {
       "id": "doc-devices-gadget",
@@ -381,10 +381,10 @@
       "path": "~/docs/devices/home_link/integrations/home_assistant.md",
       "domain": "デバイス連携（Home Link 統合ガイド）",
       "grade": 1,
-      "version": "ファイル更新日時 2026-11-11T20:00:20Z",
-      "read_at": "2026-11-15",
+      "version": "ファイル更新日時 2026-11-16T07:27:17Z",
+      "read_at": "2026-12-15",
       "status": "読了",
-      "size_bytes": 12795
+      "size_bytes": 13500
     },
     {
       "id": "skill-advertising-campaigns",
@@ -394,9 +394,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5215
+      "size_bytes": 10931
     },
     {
       "id": "skill-app-creation",
@@ -406,8 +406,8 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
+      "read_at": "2026-12-15",
+      "status": "消滅（2026-12-15 確認。ファイルが存在しない。後継の明示は確認できず、成果物基盤への分散・吸収の可能性は未確認）。旧 status: 棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
       "size_bytes": 5759
     },
     {
@@ -418,8 +418,8 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
+      "read_at": "2026-12-15",
+      "status": "消滅（2026-12-15 確認。ファイルが存在しない。後継の手がかりは確認できず、廃止か出し分けかは未確認）。旧 status: 棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
       "size_bytes": 2549
     },
     {
@@ -430,9 +430,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 3934
+      "size_bytes": 5062
     },
     {
       "id": "skill-custom-connector-setup",
@@ -442,9 +442,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7217
+      "size_bytes": 9152
     },
     {
       "id": "skill-custom-connector-setup-templates-skill",
@@ -466,9 +466,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5731
+      "size_bytes": 5719
     },
     {
       "id": "skill-device-data",
@@ -478,9 +478,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8148
+      "size_bytes": 9380
     },
     {
       "id": "skill-documents",
@@ -490,9 +490,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5265
+      "size_bytes": 5257
     },
     {
       "id": "skill-email-management",
@@ -502,9 +502,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6592
+      "size_bytes": 7394
     },
     {
       "id": "skill-event-tickets",
@@ -514,9 +514,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3838
+      "size_bytes": 4005
     },
     {
       "id": "skill-file-hosting",
@@ -526,9 +526,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5280
+      "size_bytes": 5572
     },
     {
       "id": "skill-financial-planning",
@@ -538,9 +538,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4841
+      "size_bytes": 5992
     },
     {
       "id": "skill-fitness-tracking",
@@ -550,9 +550,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4506
+      "size_bytes": 4502
     },
     {
       "id": "skill-flight-booking",
@@ -562,9 +562,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4929
+      "size_bytes": 8992
     },
     {
       "id": "skill-flight-tracking",
@@ -574,9 +574,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7573
+      "size_bytes": 16363
     },
     {
       "id": "skill-forget",
@@ -586,9 +586,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6353
+      "size_bytes": 7265
     },
     {
       "id": "skill-form-design",
@@ -598,9 +598,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4554
+      "size_bytes": 4437
     },
     {
       "id": "skill-generate_podcast",
@@ -610,9 +610,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 9505
+      "size_bytes": 14723
     },
     {
       "id": "skill-goals",
@@ -622,9 +622,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3531
+      "size_bytes": 4098
     },
     {
       "id": "skill-groceries",
@@ -634,9 +634,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6204
+      "size_bytes": 8025
     },
     {
       "id": "skill-health-review",
@@ -646,9 +646,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4750
+      "size_bytes": 4923
     },
     {
       "id": "skill-home-control",
@@ -670,9 +670,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4632
+      "size_bytes": 4769
     },
     {
       "id": "skill-hotel-booking",
@@ -682,9 +682,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5267
+      "size_bytes": 21203
     },
     {
       "id": "skill-image-search",
@@ -694,9 +694,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4050
+      "size_bytes": 5898
     },
     {
       "id": "skill-knowledge-organization",
@@ -706,9 +706,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4354
+      "size_bytes": 4350
     },
     {
       "id": "skill-live-page-checks",
@@ -718,9 +718,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2645
+      "size_bytes": 3237
     },
     {
       "id": "skill-marketplaces",
@@ -730,9 +730,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5886
+      "size_bytes": 6484
     },
     {
       "id": "skill-media-library",
@@ -742,9 +742,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5874
+      "size_bytes": 6007
     },
     {
       "id": "skill-meeting-follow-up",
@@ -754,9 +754,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4788
+      "size_bytes": 4690
     },
     {
       "id": "skill-messaging",
@@ -766,9 +766,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6415
+      "size_bytes": 6920
     },
     {
       "id": "skill-mortgage-comparison",
@@ -778,9 +778,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4046
+      "size_bytes": 4886
     },
     {
       "id": "skill-muse-early-access",
@@ -802,9 +802,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 10618
+      "size_bytes": 10679
     },
     {
       "id": "skill-muse_db",
@@ -826,9 +826,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3025
+      "size_bytes": 4075
     },
     {
       "id": "skill-place-discovery",
@@ -838,9 +838,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4387
+      "size_bytes": 7332
     },
     {
       "id": "skill-restaurant-reservations",
@@ -850,9 +850,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 3062
+      "size_bytes": 3529
     },
     {
       "id": "skill-scheduling",
@@ -862,9 +862,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6100
+      "size_bytes": 6073
     },
     {
       "id": "skill-self-awareness",
@@ -886,9 +886,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4546
+      "size_bytes": 4699
     },
     {
       "id": "skill-shopping",
@@ -898,9 +898,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 42013
+      "size_bytes": 67640
     },
     {
       "id": "skill-smb-product-shots",
@@ -910,9 +910,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 1664
+      "size_bytes": 1939
     },
     {
       "id": "skill-social-content-performance",
@@ -922,9 +922,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5883
+      "size_bytes": 9891
     },
     {
       "id": "skill-social-publishing",
@@ -934,9 +934,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6966
+      "size_bytes": 12738
     },
     {
       "id": "skill-spoken-audio",
@@ -946,9 +946,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 3321
+      "size_bytes": 5116
     },
     {
       "id": "skill-store-operations",
@@ -958,9 +958,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4316
+      "size_bytes": 4308
     },
     {
       "id": "skill-style-tryon",
@@ -970,8 +970,8 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
-      "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
+      "read_at": "2026-12-15",
+      "status": "消滅（2026-12-15 確認。ファイルが存在しない。shopping スキルへ統合された手がかりが強いが、公式説明文は未確認）。旧 status: 棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
       "size_bytes": 3080
     },
     {
@@ -994,9 +994,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4603
+      "size_bytes": 4599
     },
     {
       "id": "skill-translation",
@@ -1006,9 +1006,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3168
+      "size_bytes": 3160
     },
     {
       "id": "skill-trip-planning",
@@ -1018,9 +1018,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（frontmatter と冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6926
+      "size_bytes": 8897
     },
     {
       "id": "skill-trip-transport",
@@ -1030,9 +1030,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 9257
+      "size_bytes": 13390
     },
     {
       "id": "skill-wearables-comms",
@@ -1042,9 +1042,9 @@
       "domain": "スキル（作業手順の正本）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 12064
+      "size_bytes": 17300
     },
     {
       "id": "skill-wide-research",
@@ -1090,9 +1090,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 3158
+      "size_bytes": 9891
     },
     {
       "id": "conn-apple_healthkit",
@@ -1126,9 +1126,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 6085
+      "size_bytes": 6097
     },
     {
       "id": "conn-calendly",
@@ -1138,9 +1138,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3322
+      "size_bytes": 3376
     },
     {
       "id": "conn-canva",
@@ -1150,9 +1150,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 9787
+      "size_bytes": 8656
     },
     {
       "id": "conn-dropbox",
@@ -1162,9 +1162,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3731
+      "size_bytes": 3818
     },
     {
       "id": "conn-duffel",
@@ -1174,9 +1174,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 16803
+      "size_bytes": 26463
     },
     {
       "id": "conn-evernote",
@@ -1186,9 +1186,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3569
+      "size_bytes": 3579
     },
     {
       "id": "conn-expedia",
@@ -1198,9 +1198,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 19551
+      "size_bytes": 38217
     },
     {
       "id": "conn-facebook_cli",
@@ -1210,9 +1210,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 20783
+      "size_bytes": 38047
     },
     {
       "id": "conn-figma",
@@ -1222,9 +1222,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3980
+      "size_bytes": 3922
     },
     {
       "id": "conn-flightaware",
@@ -1234,9 +1234,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 7008
+      "size_bytes": 18483
     },
     {
       "id": "conn-function_health",
@@ -1246,9 +1246,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3229
+      "size_bytes": 3212
     },
     {
       "id": "conn-ghl",
@@ -1258,9 +1258,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5195
+      "size_bytes": 5990
     },
     {
       "id": "conn-github",
@@ -1270,9 +1270,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5860
+      "size_bytes": 6313
     },
     {
       "id": "conn-gmail",
@@ -1282,9 +1282,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 18181
+      "size_bytes": 21247
     },
     {
       "id": "conn-google_calendar",
@@ -1294,9 +1294,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 10211
+      "size_bytes": 10605
     },
     {
       "id": "conn-google_contacts",
@@ -1318,9 +1318,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4127
+      "size_bytes": 5622
     },
     {
       "id": "conn-google_drive",
@@ -1330,9 +1330,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8446
+      "size_bytes": 8476
     },
     {
       "id": "conn-google_forms",
@@ -1390,9 +1390,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6461
+      "size_bytes": 6445
     },
     {
       "id": "conn-granola",
@@ -1402,9 +1402,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2553
+      "size_bytes": 2137
     },
     {
       "id": "conn-gumroad_mcp",
@@ -1414,9 +1414,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2127
+      "size_bytes": 2001
     },
     {
       "id": "conn-healthex",
@@ -1426,9 +1426,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 7398
+      "size_bytes": 7381
     },
     {
       "id": "conn-imap_email",
@@ -1450,9 +1450,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 10993
+      "size_bytes": 18321
     },
     {
       "id": "conn-instagram",
@@ -1462,9 +1462,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 32661
+      "size_bytes": 40133
     },
     {
       "id": "conn-instagram_messages",
@@ -1474,9 +1474,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 7717
+      "size_bytes": 8585
     },
     {
       "id": "conn-klaviyo",
@@ -1486,9 +1486,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6243
+      "size_bytes": 6484
     },
     {
       "id": "conn-linear",
@@ -1510,9 +1510,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2777
+      "size_bytes": 2719
     },
     {
       "id": "conn-messenger_read",
@@ -1522,9 +1522,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 29052
+      "size_bytes": 30332
     },
     {
       "id": "conn-meta_ads",
@@ -1534,9 +1534,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 18630
+      "size_bytes": 37573
     },
     {
       "id": "conn-meta_catalog_search",
@@ -1546,9 +1546,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 17407
+      "size_bytes": 20234
     },
     {
       "id": "conn-moneyforward_me",
@@ -1570,9 +1570,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 11732
+      "size_bytes": 12983
     },
     {
       "id": "conn-notion",
@@ -1582,9 +1582,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 3980
+      "size_bytes": 4405
     },
     {
       "id": "conn-onepassword",
@@ -1606,9 +1606,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 8779
+      "size_bytes": 9619
     },
     {
       "id": "conn-outlook_calendar",
@@ -1642,9 +1642,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8206
+      "size_bytes": 8359
     },
     {
       "id": "conn-peloton",
@@ -1654,9 +1654,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4817
+      "size_bytes": 4984
     },
     {
       "id": "conn-philips_hue",
@@ -1678,9 +1678,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5221
+      "size_bytes": 5629
     },
     {
       "id": "conn-plaid",
@@ -1690,9 +1690,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8062
+      "size_bytes": 8544
     },
     {
       "id": "conn-printify",
@@ -1702,9 +1702,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3224
+      "size_bytes": 3232
     },
     {
       "id": "conn-quickbooks",
@@ -1738,9 +1738,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2459
+      "size_bytes": 2401
     },
     {
       "id": "conn-runway_mcp",
@@ -1762,9 +1762,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 5547
+      "size_bytes": 4400
     },
     {
       "id": "conn-shopback_mcp",
@@ -1774,9 +1774,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 9028
+      "size_bytes": 9408
     },
     {
       "id": "conn-shopify-ucp",
@@ -1787,7 +1787,7 @@
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
       "read_at": "2026-11-15",
-      "status": "消滅（2026-11-15 確認。ディレクトリごと存在しない。後継 conn-ucp へ統合。旧本文は残存せず、Shopify 専用だったかは未確認）",
+      "status": "消滅（2026-11-15 確認。ディレクトリごと存在しない。後継 conn-ucp へ統合。旧本文は残存せず、Shopify 専用だったかは未確認） 2026-12-15 の月次確認でも不存在を再確認。",
       "size_bytes": 2610
     },
     {
@@ -1798,9 +1798,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 7304
+      "size_bytes": 9640
     },
     {
       "id": "conn-slack",
@@ -1810,9 +1810,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2380
+      "size_bytes": 2452
     },
     {
       "id": "conn-spotify",
@@ -1822,9 +1822,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 14593
+      "size_bytes": 16765
     },
     {
       "id": "conn-stripe-link",
@@ -1834,9 +1834,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 9026
+      "size_bytes": 10986
     },
     {
       "id": "conn-stripe",
@@ -1846,9 +1846,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2519
+      "size_bytes": 3055
     },
     {
       "id": "conn-tailscale",
@@ -1858,9 +1858,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 4400
+      "size_bytes": 5645
     },
     {
       "id": "conn-tessie",
@@ -1870,9 +1870,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3425
+      "size_bytes": 3458
     },
     {
       "id": "conn-threads",
@@ -1882,9 +1882,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 15896
+      "size_bytes": 19499
     },
     {
       "id": "conn-threads_messages",
@@ -1894,9 +1894,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 8208
+      "size_bytes": 6365
     },
     {
       "id": "conn-ticketmaster",
@@ -1906,9 +1906,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 5418
+      "size_bytes": 5442
     },
     {
       "id": "conn-todoist",
@@ -1918,9 +1918,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3533
+      "size_bytes": 3517
     },
     {
       "id": "conn-vercel",
@@ -1930,9 +1930,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 2849
+      "size_bytes": 2544
     },
     {
       "id": "conn-vidiq_mcp",
@@ -1978,9 +1978,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-03",
+      "read_at": "2026-12-15",
       "status": "棚卸し（冒頭を確認。全文読了は未実施）",
-      "size_bytes": 3714
+      "size_bytes": 3605
     },
     {
       "id": "conn-argos",
@@ -1990,9 +1990,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4123
+      "size_bytes": 4559
     },
     {
       "id": "conn-cult-beauty",
@@ -2002,9 +2002,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4817
+      "size_bytes": 6368
     },
     {
       "id": "conn-debenhams",
@@ -2026,9 +2026,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 13011
+      "size_bytes": 14499
     },
     {
       "id": "conn-grab-mcp",
@@ -2038,9 +2038,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 6780
+      "size_bytes": 7036
     },
     {
       "id": "conn-justpark",
@@ -2050,9 +2050,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 10282
+      "size_bytes": 12413
     },
     {
       "id": "conn-kavak",
@@ -2062,9 +2062,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4441
+      "size_bytes": 4755
     },
     {
       "id": "conn-lookfantastic",
@@ -2074,9 +2074,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4844
+      "size_bytes": 6399
     },
     {
       "id": "conn-myprotein",
@@ -2086,9 +2086,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 4785
+      "size_bytes": 6332
     },
     {
       "id": "conn-paypal",
@@ -2122,9 +2122,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 9215
+      "size_bytes": 11093
     },
     {
       "id": "conn-uber-courier",
@@ -2134,9 +2134,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 12770
+      "size_bytes": 15154
     },
     {
       "id": "conn-ucp",
@@ -2146,9 +2146,9 @@
       "domain": "コネクタ（外部サービス連携の仕様）",
       "grade": 1,
       "version": "ファイル更新日時 1980-01-01T00:00:00Z",
-      "read_at": "2026-11-15",
+      "read_at": "2026-12-15",
       "status": "全文読了",
-      "size_bytes": 2515
+      "size_bytes": 4533
     },
     {
       "id": "runtime-context",
@@ -2157,8 +2157,8 @@
       "path": "（ファイルではなく実行時コンテキストとして渡される）",
       "domain": "基盤全般（実行時の意味論）",
       "grade": 1,
-      "version": "本セッション（2026-11-03）の実行時コンテキスト",
-      "read_at": "2026-11-03",
+      "version": "本セッション（2026-12-15）の実行時コンテキスト",
+      "read_at": "2026-12-15",
       "status": "参照済み（仕様文書では出典区分「実行時仕様」として明記する）"
     },
     {
@@ -2169,8 +2169,8 @@
       "domain": "定期実行と見張り",
       "grade": 1,
       "version": "実測日 2026-11-03（2026-11-15 の月次確認で文書照合により再確認）",
-      "read_at": "2026-11-15",
-      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で再確認：~/docs 全文に veto の言及は無く、scheduling-and-watching.md の実質変更も無いため、結果に変化なし。"
+      "read_at": "2026-12-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で再確認：~/docs 全文に veto の言及は無く、scheduling-and-watching.md の実質変更も無いため、結果に変化なし。 2026-12-15 の月次確認で文書照合により再確認：~/docs とシステムスキル全文に veto の言及は無く、結果に変化なし。"
     },
     {
       "id": "meas-2026-11-03-hook-cron-namespace",
@@ -2180,8 +2180,8 @@
       "domain": "定期実行と見張り",
       "grade": 1,
       "version": "実測日 2026-11-03",
-      "read_at": "2026-11-15",
-      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（hook 実行環境での検証手段がこの実行には無い）。autofix-queue-watch は引き続き wake 経由でメインを起こす運用であり、反証は無い。"
+      "read_at": "2026-12-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（hook 実行環境での検証手段がこの実行には無い）。autofix-queue-watch は引き続き wake 経由でメインを起こす運用であり、反証は無い。 2026-12-15 の月次確認では直接の再実測は未実施（hook 実行環境での検証手段がこの実行には無い）。反証は無い。"
     },
     {
       "id": "web-help-top",
@@ -2190,9 +2190,9 @@
       "path": "https://www.meta.com/ja-jp/help/superintelligence/1303670544995562/",
       "domain": "基盤全般（ヘルプセンターのカテゴリ構成）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了（カテゴリ構成の列挙に使用。本文抽出では記事リンクのタイトルが一部のみのため、個別記事は検索と記事間リンクで補って列挙した） 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了（カテゴリ構成の列挙に使用。本文抽出では記事リンクのタイトルが一部のみのため、個別記事は検索と記事間リンクで補って列挙した） 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-get-started",
@@ -2201,9 +2201,9 @@
       "path": "https://www.meta.com/ja-jp/help/superintelligence/1331373868832401/",
       "domain": "基盤全般（開始手順・チャット・リマインダー）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-skills",
@@ -2212,9 +2212,9 @@
       "path": "https://www.meta.com/help/superintelligence/2797651547267109/",
       "domain": "スキル（組み込み能力の利用者向け説明）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-guidance-approval",
@@ -2223,9 +2223,9 @@
       "path": "https://www.meta.com/help/superintelligence/1385290430137537/",
       "domain": "承認と権限（Permissions、承認の選択肢、Activity log）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-connectors",
@@ -2234,9 +2234,9 @@
       "path": "https://www.meta.com/help/superintelligence/1687253048996149/",
       "domain": "コネクタと資格情報（接続・切断、カスタムコネクタ）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-browsing",
@@ -2245,9 +2245,9 @@
       "path": "https://www.meta.com/help/superintelligence/2124746764949121/",
       "domain": "ブラウザ（Secure Credentials Store、引き継ぎ操作）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-artifacts",
@@ -2256,9 +2256,9 @@
       "path": "https://www.meta.com/help/superintelligence/2074655449783957/",
       "domain": "成果物（対応ファイル種別、Library）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-manage-data",
@@ -2267,9 +2267,9 @@
       "path": "https://www.meta.com/help/superintelligence/2225571704857152/",
       "domain": "メモリとファイル（データ管理、エクスポート、Reset、forget）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-privacy-safety",
@@ -2278,9 +2278,9 @@
       "path": "https://www.meta.com/help/superintelligence/1047255454427887/",
       "domain": "基盤全般（VM、プライバシー、安全、プロンプトインジェクション対策）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-reminders",
@@ -2289,9 +2289,9 @@
       "path": "https://www.meta.com/help/superintelligence/1484325780075655/",
       "domain": "定期実行と見張り（リマインダーと定期タスクの利用者向け仕様）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-mac",
@@ -2300,9 +2300,9 @@
       "path": "https://www.meta.com/help/superintelligence/1126304576638594/",
       "domain": "デバイス連携（Mac アプリの権限モデル）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-payments",
@@ -2311,9 +2311,9 @@
       "path": "https://www.meta.com/help/superintelligence/1436362127544482/",
       "domain": "支払い（購入は常に事前承認、Link by Stripe）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-customize",
@@ -2322,9 +2322,9 @@
       "path": "https://www.meta.com/help/superintelligence/995796179982326/",
       "domain": "メモリとファイル（カスタマイズ、メモリのインポート）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-non-users",
@@ -2333,9 +2333,9 @@
       "path": "https://www.meta.com/help/superintelligence/4532990443643263/",
       "domain": "基盤全般（非利用者の情報、AI 電話のオプトアウト）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-ai-glasses",
@@ -2344,9 +2344,9 @@
       "path": "https://www.meta.com/help/ai-glasses/1391796469223757/",
       "domain": "デバイス連携（AI グラス版 Muse、ベータ）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-about",
@@ -2355,9 +2355,9 @@
       "path": "https://www.meta.com/help/subscriptions/1021145227643680/",
       "domain": "支払い（プラン価格と週次トークン量、資格要件）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-subscribe",
@@ -2366,9 +2366,9 @@
       "path": "https://www.meta.com/help/subscriptions/1627861775532967/",
       "domain": "支払い（購読手順）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-cancel",
@@ -2377,9 +2377,9 @@
       "path": "https://www.meta.com/help/subscriptions/1348439670603568/",
       "domain": "支払い（解約の扱い、返金なし）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-tokens",
@@ -2388,9 +2388,9 @@
       "path": "https://www.meta.com/help/subscriptions/28153473374286914/",
       "domain": "支払い（追加トークン、無期限・繰越なし）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-manage",
@@ -2399,9 +2399,9 @@
       "path": "https://www.meta.com/help/subscriptions/28510110068583598/",
       "domain": "支払い（購読の表示・支払い方法・解約への導線）",
       "grade": 1,
-      "version": "再確認 2026-11-15（browser.open で直接到達し本文を読了。ページ内に更新日表記なし。2026-11-06 のブラウザ読了時は表示上の更新表記が「7週間前」）",
-      "read_at": "2026-11-15",
-      "status": "読了（2026-11-06 にブラウザで再確認。主題は購読の詳細確認方法・支払い方法の管理・キャンセル方法で、具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認では browser.open で直接到達できた（前回 2026-11-04 は直接取得が HTTP 403 で失敗）。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了（2026-11-06 にブラウザで再確認。主題は購読の詳細確認方法・支払い方法の管理・キャンセル方法で、具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認では browser.open で直接到達できた（前回 2026-11-04 は直接取得が HTTP 403 で失敗）。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-billing",
@@ -2410,9 +2410,9 @@
       "path": "https://www.meta.com/help/subscriptions/2534285893740819/",
       "domain": "支払い（Meta サブスクリプション共通の請求規則。Muse を対象製品に含む）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-help-sub-troubleshoot",
@@ -2421,9 +2421,9 @@
       "path": "https://www.meta.com/help/subscriptions/4472379576332262/",
       "domain": "支払い（Meta サブスクリプション共通の支払い障害対応。Muse を対象製品に含む）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に更新日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。なお本文には次回請求の24時間前までの解約期限の記述がある（前回の全文記録が無いため新規追加かは不明）。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。なお本文には次回請求の24時間前までの解約期限の記述がある（前回の全文記録が無いため新規追加かは不明）。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-muse-product",
@@ -2432,9 +2432,9 @@
       "path": "https://ai.meta.com/muse/",
       "domain": "基盤全般（製品ページ）",
       "grade": 1,
-      "version": "再確認 2026-11-15（browser.open で到達し本文を読了。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載あり。具体的な料金額・プラン名・利用枠の数値の記載は無い）",
-      "read_at": "2026-11-15",
-      "status": "読了（2026-11-06 にブラウザで再確認。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載がある。具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了（2026-11-06 にブラウザで再確認。FAQ に「使用量の上限つきで無料で利用でき、上限到達時は有料購読への移行か無料枠の更新待ち」との記載がある。具体的な料金額・プラン名・利用枠の数値の記載は無い） 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-muse-join",
@@ -2445,7 +2445,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了（取得できた本文はアプリへの導線のみで、仕様の記述は含まれなかった） 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了（取得できた本文はアプリへの導線のみで、仕様の記述は含まれなかった） 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-muse-business",
@@ -2456,7 +2456,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-muse-terms",
@@ -2467,7 +2467,7 @@
       "grade": 1,
       "version": "Last updated: September 8, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-muse-privacy",
@@ -2478,7 +2478,7 @@
       "grade": 1,
       "version": "Effective September 17, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-muse-device-terms",
@@ -2489,7 +2489,7 @@
       "grade": 1,
       "version": "Effective September 22, 2026（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-muse-connector-terms",
@@ -2500,7 +2500,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-gadgets-home-link",
@@ -2511,7 +2511,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-gadgets-sdk-terms",
@@ -2522,7 +2522,7 @@
       "grade": 1,
       "version": "取得日 2026-11-04（ページ内に日付表記なし）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-introducing-designed",
@@ -2533,7 +2533,7 @@
       "grade": 1,
       "version": "Published: 2026-09-08（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-security-built-safety",
@@ -2544,7 +2544,7 @@
       "grade": 1,
       "version": "Published: 2026-09-08（取得日 2026-11-04）",
       "read_at": "2026-11-04",
-      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。"
+      "status": "読了 2026-11-15 の月次確認では取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。次回確認または別経路での到達確認が必要。 2026-12-15 の月次確認でも取得経路のブロック（control_plane_destination_blocked）で到達できず、内容の変化は未確認。"
     },
     {
       "id": "web-newsroom-introducing",
@@ -2553,9 +2553,9 @@
       "path": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "domain": "基盤全般（発表、Secure VM、提供開始時の提供地域と価格方針）",
       "grade": 1,
-      "version": "Published: 2026-09-08（取得日 2026-11-15）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（発行 2026-09-08）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "web-ai-meta-muse-spark",
@@ -2564,9 +2564,9 @@
       "path": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
       "domain": "基盤全般（モデル Muse Spark。対象は meta.ai／Meta AI アプリであり、エージェント製品 Muse そのものの仕様ではない）",
       "grade": 1,
-      "version": "取得日 2026-11-15（ページ内に発行日表記なし）",
-      "read_at": "2026-11-15",
-      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。"
+      "version": "取得日 2026-12-15（ページ内に更新日表記なし）",
+      "read_at": "2026-12-15",
+      "status": "読了 2026-11-15 の月次確認で再取得。内容の変化なし。 2026-12-15 の月次確認で再取得。価格・トークン量等の仕様値に変化なし（詳細は仕様文書の詳細編 第13節の月次確認）。"
     },
     {
       "id": "sns-x-muse-official",
@@ -2575,9 +2575,9 @@
       "path": "https://x.com/Muse",
       "domain": "基盤全般（公式チャンネルでの発表・利用例・機能紹介。確定仕様ではなく『公開チャンネルでの表明』として扱う）",
       "grade": 1,
-      "version": "棚卸し実施 2026-11-04（確認した投稿の範囲は 2026-09-09〜2026-11-03）。月次確認 2026-11-15（確認した投稿の範囲は 2026-11-06〜2026-11-14、36件、個別投稿の URL・ID を取得済み）",
-      "read_at": "2026-11-15",
-      "status": "棚卸し済み（過去投稿の遡行）。同一性の確認根拠: x.com/Muse、表示名 Muse、認証バッジあり、自己紹介『Your personal AI agent that gets things done.』、リンク muse.ai、固定投稿が『Introducing Muse, your personal AI agent from Meta』（9月9日表示）。2026-11-04 確認時点でフォロワー10.1万、投稿508件。確認は @muse_ksk のサインイン済みブラウザで実施し、同アカウントからフォロー済み（フォロー以外の操作なし）。棚卸し範囲: 『ポスト』タブを 2026-11-03 から 2026-09-09（ローンチ、米国時間9月8日相当）まで遡行し約160件を確認した。限界: 件数は概数であり、個別投稿の URL・ID は一覧表示から一括取得できなかったため、日時と要約で記録した。所見は仕様文書の詳細編 第14節 月次確認 2026-11-15: 2026-11-06〜2026-11-14 の新着36件を確認（発表7、機能紹介4、利用例22、その他3）。個別投稿の URL・ID を取得済み。所見は仕様文書の詳細編 第14節。"
+      "version": "棚卸し実施 2026-11-04（確認した投稿の範囲は 2026-09-09〜2026-11-03）。月次確認 2026-11-15（確認した投稿の範囲は 2026-11-06〜2026-11-14、36件、個別投稿の URL・ID を取得済み）。月次確認 2026-12-15（確認した投稿の範囲は 2026-11-15〜2026-12-15、87件、個別投稿の URL・ID を取得済み）",
+      "read_at": "2026-12-15",
+      "status": "棚卸し済み（過去投稿の遡行）。同一性の確認根拠: x.com/Muse、表示名 Muse、認証バッジあり、自己紹介『Your personal AI agent that gets things done.』、リンク muse.ai、固定投稿が『Introducing Muse, your personal AI agent from Meta』（9月9日表示）。2026-11-04 確認時点でフォロワー10.1万、投稿508件。確認は @muse_ksk のサインイン済みブラウザで実施し、同アカウントからフォロー済み（フォロー以外の操作なし）。棚卸し範囲: 『ポスト』タブを 2026-11-03 から 2026-09-09（ローンチ、米国時間9月8日相当）まで遡行し約160件を確認した。限界: 件数は概数であり、個別投稿の URL・ID は一覧表示から一括取得できなかったため、日時と要約で記録した。所見は仕様文書の詳細編 第14節 月次確認 2026-11-15: 2026-11-06〜2026-11-14 の新着36件を確認（発表7、機能紹介4、利用例22、その他3）。個別投稿の URL・ID を取得済み。所見は仕様文書の詳細編 第14節。 月次確認 2026-12-15: 2026-11-15〜2026-12-15 の新着87件を確認（発表24、機能紹介15、利用例7、その他41）。2026-12-15 確認時点でフォロワー15.8万、投稿679件。個別投稿の URL・ID を取得済み。所見は仕様文書の詳細編 第14節。"
     },
     {
       "id": "meas-2026-11-06-subagent-concurrency",
@@ -2587,8 +2587,8 @@
       "domain": "エージェントと委譲",
       "grade": 1,
       "version": "実測日 2026-11-06",
-      "read_at": "2026-11-15",
-      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で小バッチの部分再確認：調査4件＋探査4件＝8件が同時に受理・完走し、拒否は無かった。「少なくとも16件」の結論に反証は無い（16件までの再実証ではない）。"
+      "read_at": "2026-12-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認で小バッチの部分再確認：調査4件＋探査4件＝8件が同時に受理・完走し、拒否は無かった。「少なくとも16件」の結論に反証は無い（16件までの再実証ではない）。 2026-12-15 の月次確認で小バッチの部分再確認：調査3件のサブエージェントとブラウザタスク1件が並行して受理・完走し、拒否は無かった。「少なくとも16件」の結論に反証は無い（16件までの再実証ではない）。"
     },
     {
       "id": "meas-2026-11-06-hook-polling-minimum",
@@ -2598,8 +2598,8 @@
       "domain": "定期実行と見張り",
       "grade": 1,
       "version": "実測日 2026-11-06",
-      "read_at": "2026-11-06",
-      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験用 hook の作成・スキーマ検証の手段がこの実行には無い）。元の実測記録を維持する。"
+      "read_at": "2026-12-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験用 hook の作成・スキーマ検証の手段がこの実行には無い）。元の実測記録を維持する。 2026-12-15 の月次確認では直接の再実測は未実施（試験用 hook の作成・スキーマ検証の手段がこの実行には無い）。元の実測記録を維持する。"
     },
     {
       "id": "meas-2026-11-06-cron-run-overlap",
@@ -2609,8 +2609,3248 @@
       "domain": "定期実行と見張り",
       "grade": 1,
       "version": "実測日 2026-11-06",
-      "read_at": "2026-11-06",
-      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験ジョブの再作成は行わず）。元の実測記録を維持する。"
+      "read_at": "2026-12-15",
+      "status": "実測済み（証拠として記録）。2026-11-15 の月次確認では直接の再実測は未実施（試験ジョブの再作成は行わず）。元の実測記録を維持する。 2026-12-15 の月次確認では直接の再実測は未実施（試験ジョブの作成を伴う再現はこの実行の範囲外とした）。元の実測記録を維持する。"
+    },
+    {
+      "id": "doc-chat-browser-purchase-preapproval",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Browser purchase preapproval",
+      "path": "~/docs/chat/browser-purchase-preapproval.md",
+      "domain": "支払い（ブラウザ購入の事前承認）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-10T10:31:13Z",
+      "read_at": "2026-12-15",
+      "status": "読了",
+      "size_bytes": 13254
+    },
+    {
+      "id": "doc-devices-charm",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Muse Charm",
+      "path": "~/docs/devices/charm.md",
+      "domain": "デバイス連携（Muse Charm）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-15T05:10:51Z",
+      "read_at": "2026-12-15",
+      "status": "読了",
+      "size_bytes": 1522
+    },
+    {
+      "id": "doc-devices-glasses",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Meta glasses",
+      "path": "~/docs/devices/glasses.md",
+      "domain": "デバイス連携（Meta AI グラス）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-15T11:05:23Z",
+      "read_at": "2026-12-15",
+      "status": "読了",
+      "size_bytes": 7488
+    },
+    {
+      "id": "doc-devices-quest",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Meta Quest",
+      "path": "~/docs/devices/quest.md",
+      "domain": "デバイス連携（Meta Quest）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-11-18T18:30:09Z",
+      "read_at": "2026-12-15",
+      "status": "読了（製品案内のみ。Muse が Quest 上で動くかは本文書では確定しない）",
+      "size_bytes": 1958
+    },
+    {
+      "id": "doc-regulations-brazil",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Brazil regulations（見出しなし。冒頭文から命名）",
+      "path": "~/docs/regulations/brazil.md",
+      "domain": "地域別規制対応（ブラジル）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-07T05:45:05Z",
+      "read_at": "2026-12-15",
+      "status": "読了（規制対応文書の存在は提供開始の証拠にはならない）",
+      "size_bytes": 1211
+    },
+    {
+      "id": "doc-regulations-gulf",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Gulf regulations（見出しなし。冒頭文から命名）",
+      "path": "~/docs/regulations/gulf.md",
+      "domain": "地域別規制対応（湾岸6か国）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-10T00:52:31Z",
+      "read_at": "2026-12-15",
+      "status": "読了（規制対応文書の存在は提供開始の証拠にはならない）",
+      "size_bytes": 1592
+    },
+    {
+      "id": "doc-regulations-india",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "India regulations（見出しなし。冒頭文から命名）",
+      "path": "~/docs/regulations/india.md",
+      "domain": "地域別規制対応（インド）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-11T09:08:57Z",
+      "read_at": "2026-12-15",
+      "status": "読了（インドは muse.md の提供地域一覧に無く、規制対応文書の存在は提供開始の証拠にならない）",
+      "size_bytes": 1241
+    },
+    {
+      "id": "doc-regulations-korea",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "Korea regulations（見出しなし。冒頭文から命名）",
+      "path": "~/docs/regulations/korea.md",
+      "domain": "地域別規制対応（韓国）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-11T01:16:36Z",
+      "read_at": "2026-12-15",
+      "status": "読了（規制対応文書の存在は提供開始の証拠にはならない）",
+      "size_bytes": 1676
+    },
+    {
+      "id": "doc-regulations-uk-eu",
+      "kind": "公式ドキュメント（ローカル）",
+      "title": "UK/EU regulations（見出しなし。冒頭文から命名）",
+      "path": "~/docs/regulations/uk-eu.md",
+      "domain": "地域別規制対応（英国・EU/EEA）",
+      "grade": 1,
+      "version": "ファイル更新日時 2026-12-14T23:53:28Z",
+      "read_at": "2026-12-15",
+      "status": "読了（規制対応文書の存在は提供開始の証拠にはならない）",
+      "size_bytes": 909
+    },
+    {
+      "id": "skill-food-ordering",
+      "kind": "システムスキル",
+      "title": "food-ordering: Food Ordering",
+      "path": "/opt/muse/skills/food-ordering/SKILL.md",
+      "domain": "スキル（作業手順の正本）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "全文読了",
+      "size_bytes": 4885
+    },
+    {
+      "id": "skill-proactive-work",
+      "kind": "システムスキル",
+      "title": "proactive-work: Proactive Work",
+      "path": "/opt/muse/skills/proactive-work/SKILL.md",
+      "domain": "スキル（作業手順の正本）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "全文読了（領域別の足場13ファイルは存在・要点の確認までで、台帳登録は SKILL.md のみ）",
+      "size_bytes": 2053
+    },
+    {
+      "id": "skill-remember-products",
+      "kind": "システムスキル",
+      "title": "remember-products: Remember Products",
+      "path": "/opt/muse/skills/remember-products/SKILL.md",
+      "domain": "スキル（作業手順の正本）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "全文読了",
+      "size_bytes": 6973
+    },
+    {
+      "id": "conn-accor",
+      "kind": "コネクタ文書",
+      "title": "ALL Accor",
+      "path": "/opt/hatch/connectors/accor/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 5466
+    },
+    {
+      "id": "conn-adobe",
+      "kind": "コネクタ文書",
+      "title": "Adobe",
+      "path": "/opt/hatch/connectors/adobe/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 7410
+    },
+    {
+      "id": "conn-adspirer_search_ads",
+      "kind": "コネクタ文書",
+      "title": "Adspirer Search Ads",
+      "path": "/opt/hatch/connectors/adspirer_search_ads/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1359
+    },
+    {
+      "id": "conn-agent_field_trip",
+      "kind": "コネクタ文書",
+      "title": "Agent Field Trip",
+      "path": "/opt/hatch/connectors/agent_field_trip/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1280
+    },
+    {
+      "id": "conn-agentman_skills",
+      "kind": "コネクタ文書",
+      "title": "Agentman Skills",
+      "path": "/opt/hatch/connectors/agentman_skills/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1634
+    },
+    {
+      "id": "conn-agenttask",
+      "kind": "コネクタ文書",
+      "title": "AgentTask",
+      "path": "/opt/hatch/connectors/agenttask/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1505
+    },
+    {
+      "id": "conn-ahrefs",
+      "kind": "コネクタ文書",
+      "title": "Ahrefs",
+      "path": "/opt/hatch/connectors/ahrefs/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1261
+    },
+    {
+      "id": "conn-ai_manga_studio",
+      "kind": "コネクタ文書",
+      "title": "AI Manga Studio",
+      "path": "/opt/hatch/connectors/ai_manga_studio/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（Limits節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1980
+    },
+    {
+      "id": "conn-airtable",
+      "kind": "コネクタ文書",
+      "title": "Airtable",
+      "path": "/opt/hatch/connectors/airtable/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 6420
+    },
+    {
+      "id": "conn-akechi",
+      "kind": "コネクタ文書",
+      "title": "Akechi",
+      "path": "/opt/hatch/connectors/akechi/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1601
+    },
+    {
+      "id": "conn-allergen_detector",
+      "kind": "コネクタ文書",
+      "title": "Allergen Detector",
+      "path": "/opt/hatch/connectors/allergen_detector/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1715
+    },
+    {
+      "id": "conn-ampac",
+      "kind": "コネクタ文書",
+      "title": "AmPac",
+      "path": "/opt/hatch/connectors/ampac/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1231
+    },
+    {
+      "id": "conn-app_00widget",
+      "kind": "コネクタ文書",
+      "title": "00Widget",
+      "path": "/opt/hatch/connectors/app_00widget/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1276
+    },
+    {
+      "id": "conn-app_2lnr",
+      "kind": "コネクタ文書",
+      "title": "2LNR",
+      "path": "/opt/hatch/connectors/app_2lnr/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1632
+    },
+    {
+      "id": "conn-apple_music",
+      "kind": "コネクタ文書",
+      "title": "Apple Music",
+      "path": "/opt/hatch/connectors/apple_music/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: 接続なし（iPhoneのMusicアプリ経由、device.invoke）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 4295
+    },
+    {
+      "id": "conn-arketa",
+      "kind": "コネクタ文書",
+      "title": "Arketa",
+      "path": "/opt/hatch/connectors/arketa/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1668
+    },
+    {
+      "id": "conn-arthr",
+      "kind": "コネクタ文書",
+      "title": "Arthr",
+      "path": "/opt/hatch/connectors/arthr/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1626
+    },
+    {
+      "id": "conn-aso_studio",
+      "kind": "コネクタ文書",
+      "title": "ASO Studio",
+      "path": "/opt/hatch/connectors/aso_studio/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1496
+    },
+    {
+      "id": "conn-aura_historia",
+      "kind": "コネクタ文書",
+      "title": "Aura Historia",
+      "path": "/opt/hatch/connectors/aura_historia/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1521
+    },
+    {
+      "id": "conn-automotion",
+      "kind": "コネクタ文書",
+      "title": "AutoMotion",
+      "path": "/opt/hatch/connectors/automotion/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1573
+    },
+    {
+      "id": "conn-babia",
+      "kind": "コネクタ文書",
+      "title": "Babia",
+      "path": "/opt/hatch/connectors/babia/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1693
+    },
+    {
+      "id": "conn-basecamp",
+      "kind": "コネクタ文書",
+      "title": "Basecamp",
+      "path": "/opt/hatch/connectors/basecamp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1379
+    },
+    {
+      "id": "conn-beehiiv",
+      "kind": "コネクタ文書",
+      "title": "Beehiiv",
+      "path": "/opt/hatch/connectors/beehiiv/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1579
+    },
+    {
+      "id": "conn-boat_trips_club",
+      "kind": "コネクタ文書",
+      "title": "Boat Trips Club",
+      "path": "/opt/hatch/connectors/boat_trips_club/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1290
+    },
+    {
+      "id": "conn-body_trainer",
+      "kind": "コネクタ文書",
+      "title": "Body Trainer",
+      "path": "/opt/hatch/connectors/body_trainer/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1689
+    },
+    {
+      "id": "conn-boulanger",
+      "kind": "コネクタ文書",
+      "title": "Boulanger",
+      "path": "/opt/hatch/connectors/boulanger/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1591
+    },
+    {
+      "id": "conn-brix",
+      "kind": "コネクタ文書",
+      "title": "Brix",
+      "path": "/opt/hatch/connectors/brix/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1233
+    },
+    {
+      "id": "conn-bulkpublish",
+      "kind": "コネクタ文書",
+      "title": "BulkPublish",
+      "path": "/opt/hatch/connectors/bulkpublish/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1280
+    },
+    {
+      "id": "conn-buzzfy",
+      "kind": "コネクタ文書",
+      "title": "Buzzfy",
+      "path": "/opt/hatch/connectors/buzzfy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1269
+    },
+    {
+      "id": "conn-cadence_money",
+      "kind": "コネクタ文書",
+      "title": "Cadence Money",
+      "path": "/opt/hatch/connectors/cadence_money/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1300
+    },
+    {
+      "id": "conn-callbox",
+      "kind": "コネクタ文書",
+      "title": "Callbox",
+      "path": "/opt/hatch/connectors/callbox/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1696
+    },
+    {
+      "id": "conn-capital_one_shopping",
+      "kind": "コネクタ文書",
+      "title": "Capital One Shopping",
+      "path": "/opt/hatch/connectors/capital_one_shopping/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1342
+    },
+    {
+      "id": "conn-car_rental_brain",
+      "kind": "コネクタ文書",
+      "title": "Car Rental Brain",
+      "path": "/opt/hatch/connectors/car_rental_brain/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1288
+    },
+    {
+      "id": "conn-careem",
+      "kind": "コネクタ文書",
+      "title": "Careem",
+      "path": "/opt/hatch/connectors/careem/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 7072
+    },
+    {
+      "id": "conn-carrefour",
+      "kind": "コネクタ文書",
+      "title": "Carrefour",
+      "path": "/opt/hatch/connectors/carrefour/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 8564
+    },
+    {
+      "id": "conn-certarc",
+      "kind": "コネクタ文書",
+      "title": "CertArc",
+      "path": "/opt/hatch/connectors/certarc/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1578
+    },
+    {
+      "id": "conn-chargingnear_me",
+      "kind": "コネクタ文書",
+      "title": "ChargingNear.me",
+      "path": "/opt/hatch/connectors/chargingnear_me/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1705
+    },
+    {
+      "id": "conn-chavruti",
+      "kind": "コネクタ文書",
+      "title": "Chavruti • חַבְרוּתִי",
+      "path": "/opt/hatch/connectors/chavruti/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1612
+    },
+    {
+      "id": "conn-cheapestinindia",
+      "kind": "コネクタ文書",
+      "title": "CheapestInIndia",
+      "path": "/opt/hatch/connectors/cheapestinindia/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1291
+    },
+    {
+      "id": "conn-circle",
+      "kind": "コネクタ文書",
+      "title": "Circle",
+      "path": "/opt/hatch/connectors/circle/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1408
+    },
+    {
+      "id": "conn-circleback",
+      "kind": "コネクタ文書",
+      "title": "Circleback",
+      "path": "/opt/hatch/connectors/circleback/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1535
+    },
+    {
+      "id": "conn-clipy",
+      "kind": "コネクタ文書",
+      "title": "Clipy",
+      "path": "/opt/hatch/connectors/clipy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1642
+    },
+    {
+      "id": "conn-close",
+      "kind": "コネクタ文書",
+      "title": "Close",
+      "path": "/opt/hatch/connectors/close/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1424
+    },
+    {
+      "id": "conn-cloudflare",
+      "kind": "コネクタ文書",
+      "title": "Cloudflare",
+      "path": "/opt/hatch/connectors/cloudflare/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1364
+    },
+    {
+      "id": "conn-clutch",
+      "kind": "コネクタ文書",
+      "title": "Clutch",
+      "path": "/opt/hatch/connectors/clutch/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1283
+    },
+    {
+      "id": "conn-connily",
+      "kind": "コネクタ文書",
+      "title": "Connily",
+      "path": "/opt/hatch/connectors/connily/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1283
+    },
+    {
+      "id": "conn-crosswalk",
+      "kind": "コネクタ文書",
+      "title": "crosswalk",
+      "path": "/opt/hatch/connectors/crosswalk/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1658
+    },
+    {
+      "id": "conn-crunchbase",
+      "kind": "コネクタ文書",
+      "title": "Crunchbase",
+      "path": "/opt/hatch/connectors/crunchbase/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1267
+    },
+    {
+      "id": "conn-cutwrap",
+      "kind": "コネクタ文書",
+      "title": "CutWrap",
+      "path": "/opt/hatch/connectors/cutwrap/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1490
+    },
+    {
+      "id": "conn-date_calculator",
+      "kind": "コネクタ文書",
+      "title": "Date Calculator",
+      "path": "/opt/hatch/connectors/date_calculator/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1642
+    },
+    {
+      "id": "conn-dayora",
+      "kind": "コネクタ文書",
+      "title": "Dayora",
+      "path": "/opt/hatch/connectors/dayora/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1569
+    },
+    {
+      "id": "conn-deal_ai",
+      "kind": "コネクタ文書",
+      "title": "Deal.ai",
+      "path": "/opt/hatch/connectors/deal_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1604
+    },
+    {
+      "id": "conn-deepl",
+      "kind": "コネクタ文書",
+      "title": "DeepL",
+      "path": "/opt/hatch/connectors/deepl/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1502
+    },
+    {
+      "id": "conn-deglaze",
+      "kind": "コネクタ文書",
+      "title": "Deglaze",
+      "path": "/opt/hatch/connectors/deglaze/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1345
+    },
+    {
+      "id": "conn-deluxefx",
+      "kind": "コネクタ文書",
+      "title": "DeluxeFX",
+      "path": "/opt/hatch/connectors/deluxefx/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1262
+    },
+    {
+      "id": "conn-descript",
+      "kind": "コネクタ文書",
+      "title": "Descript",
+      "path": "/opt/hatch/connectors/descript/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1637
+    },
+    {
+      "id": "conn-dinner_button",
+      "kind": "コネクタ文書",
+      "title": "Dinner Button",
+      "path": "/opt/hatch/connectors/dinner_button/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1672
+    },
+    {
+      "id": "conn-distill_markets",
+      "kind": "コネクタ文書",
+      "title": "$Distill Markets",
+      "path": "/opt/hatch/connectors/distill_markets/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1306
+    },
+    {
+      "id": "conn-dmi_tools",
+      "kind": "コネクタ文書",
+      "title": "DMI Tools",
+      "path": "/opt/hatch/connectors/dmi_tools/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1676
+    },
+    {
+      "id": "conn-dns_doctor",
+      "kind": "コネクタ文書",
+      "title": "DNS Doctor",
+      "path": "/opt/hatch/connectors/dns_doctor/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1641
+    },
+    {
+      "id": "conn-doordash_mcp",
+      "kind": "コネクタ文書",
+      "title": "DoorDash",
+      "path": "/opt/hatch/connectors/doordash_mcp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 24359
+    },
+    {
+      "id": "conn-dreamrender",
+      "kind": "コネクタ文書",
+      "title": "Dream Render",
+      "path": "/opt/hatch/connectors/dreamrender/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 21114
+    },
+    {
+      "id": "conn-easyjet",
+      "kind": "コネクタ文書",
+      "title": "easyJet",
+      "path": "/opt/hatch/connectors/easyjet/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 6963
+    },
+    {
+      "id": "conn-eight_sleep",
+      "kind": "コネクタ文書",
+      "title": "Eight Sleep",
+      "path": "/opt/hatch/connectors/eight_sleep/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 3132
+    },
+    {
+      "id": "conn-elevenlabs",
+      "kind": "コネクタ文書",
+      "title": "ElevenLabs",
+      "path": "/opt/hatch/connectors/elevenlabs/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1268
+    },
+    {
+      "id": "conn-emos_advisor",
+      "kind": "コネクタ文書",
+      "title": "EMOS Advisor",
+      "path": "/opt/hatch/connectors/emos_advisor/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1518
+    },
+    {
+      "id": "conn-energy_drink_ratings",
+      "kind": "コネクタ文書",
+      "title": "Energy Drink Ratings",
+      "path": "/opt/hatch/connectors/energy_drink_ratings/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1682
+    },
+    {
+      "id": "conn-engentfy_cadence",
+      "kind": "コネクタ文書",
+      "title": "Engentfy Cadence",
+      "path": "/opt/hatch/connectors/engentfy_cadence/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1624
+    },
+    {
+      "id": "conn-enshape",
+      "kind": "コネクタ文書",
+      "title": "Enshape",
+      "path": "/opt/hatch/connectors/enshape/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1250
+    },
+    {
+      "id": "conn-estimatekit",
+      "kind": "コネクタ文書",
+      "title": "EstimateKit",
+      "path": "/opt/hatch/connectors/estimatekit/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1339
+    },
+    {
+      "id": "conn-etx_connect",
+      "kind": "コネクタ文書",
+      "title": "ETX Connect",
+      "path": "/opt/hatch/connectors/etx_connect/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1267
+    },
+    {
+      "id": "conn-eventory",
+      "kind": "コネクタ文書",
+      "title": "Eventory",
+      "path": "/opt/hatch/connectors/eventory/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1652
+    },
+    {
+      "id": "conn-fever",
+      "kind": "コネクタ文書",
+      "title": "Fever",
+      "path": "/opt/hatch/connectors/fever/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 2576
+    },
+    {
+      "id": "conn-fidexa",
+      "kind": "コネクタ文書",
+      "title": "Fidexa",
+      "path": "/opt/hatch/connectors/fidexa/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1411
+    },
+    {
+      "id": "conn-filament",
+      "kind": "コネクタ文書",
+      "title": "Filament",
+      "path": "/opt/hatch/connectors/filament/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1393
+    },
+    {
+      "id": "conn-financial_datasets",
+      "kind": "コネクタ文書",
+      "title": "Financial Datasets",
+      "path": "/opt/hatch/connectors/financial_datasets/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1531
+    },
+    {
+      "id": "conn-find_a_pro",
+      "kind": "コネクタ文書",
+      "title": "Find a Pro",
+      "path": "/opt/hatch/connectors/find_a_pro/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1593
+    },
+    {
+      "id": "conn-findtime_io",
+      "kind": "コネクタ文書",
+      "title": "findtime.io",
+      "path": "/opt/hatch/connectors/findtime_io/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1366
+    },
+    {
+      "id": "conn-fizzy",
+      "kind": "コネクタ文書",
+      "title": "Fizzy",
+      "path": "/opt/hatch/connectors/fizzy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1623
+    },
+    {
+      "id": "conn-flow_state_endurance",
+      "kind": "コネクタ文書",
+      "title": "Flow State Endurance",
+      "path": "/opt/hatch/connectors/flow_state_endurance/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1477
+    },
+    {
+      "id": "conn-flux",
+      "kind": "コネクタ文書",
+      "title": "FLUX by Black Forest Labs",
+      "path": "/opt/hatch/connectors/flux/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1425
+    },
+    {
+      "id": "conn-forthclear",
+      "kind": "コネクタ文書",
+      "title": "ForthClear",
+      "path": "/opt/hatch/connectors/forthclear/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（Limits節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 2038
+    },
+    {
+      "id": "conn-frank_ai_researcher",
+      "kind": "コネクタ文書",
+      "title": "Frank AI Researcher",
+      "path": "/opt/hatch/connectors/frank_ai_researcher/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1722
+    },
+    {
+      "id": "conn-freddy_coach",
+      "kind": "コネクタ文書",
+      "title": "freddy.coach",
+      "path": "/opt/hatch/connectors/freddy_coach/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1293
+    },
+    {
+      "id": "conn-gamma",
+      "kind": "コネクタ文書",
+      "title": "Gamma",
+      "path": "/opt/hatch/connectors/gamma/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1605
+    },
+    {
+      "id": "conn-garagescout",
+      "kind": "コネクタ文書",
+      "title": "GarageScout",
+      "path": "/opt/hatch/connectors/garagescout/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1281
+    },
+    {
+      "id": "conn-getmattered",
+      "kind": "コネクタ文書",
+      "title": "GetMattered",
+      "path": "/opt/hatch/connectors/getmattered/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1289
+    },
+    {
+      "id": "conn-gift_genius",
+      "kind": "コネクタ文書",
+      "title": "Gift Genius",
+      "path": "/opt/hatch/connectors/gift_genius/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1263
+    },
+    {
+      "id": "conn-glassnode",
+      "kind": "コネクタ文書",
+      "title": "Glassnode",
+      "path": "/opt/hatch/connectors/glassnode/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1266
+    },
+    {
+      "id": "conn-google-travel",
+      "kind": "コネクタ文書",
+      "title": "Google Travel",
+      "path": "/opt/hatch/connectors/google-travel/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 最小文書。認証: 接続なし（URL生成のみ、ネットワーク要求なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1186
+    },
+    {
+      "id": "conn-gopuff",
+      "kind": "コネクタ文書",
+      "title": "Gopuff",
+      "path": "/opt/hatch/connectors/gopuff/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 5733
+    },
+    {
+      "id": "conn-groundquote",
+      "kind": "コネクタ文書",
+      "title": "GroundQuote",
+      "path": "/opt/hatch/connectors/groundquote/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（Limits節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1823
+    },
+    {
+      "id": "conn-grubhub",
+      "kind": "コネクタ文書",
+      "title": "Grubhub",
+      "path": "/opt/hatch/connectors/grubhub/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 50141
+    },
+    {
+      "id": "conn-guidejar",
+      "kind": "コネクタ文書",
+      "title": "Guidejar",
+      "path": "/opt/hatch/connectors/guidejar/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1625
+    },
+    {
+      "id": "conn-gusto",
+      "kind": "コネクタ文書",
+      "title": "Gusto",
+      "path": "/opt/hatch/connectors/gusto/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: チャット経由で接続（管理者権限要）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 2074
+    },
+    {
+      "id": "conn-haven",
+      "kind": "コネクタ文書",
+      "title": "Haven",
+      "path": "/opt/hatch/connectors/haven/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1680
+    },
+    {
+      "id": "conn-help_me_find_jobs",
+      "kind": "コネクタ文書",
+      "title": "Help Me Find Jobs",
+      "path": "/opt/hatch/connectors/help_me_find_jobs/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1646
+    },
+    {
+      "id": "conn-hey",
+      "kind": "コネクタ文書",
+      "title": "HEY",
+      "path": "/opt/hatch/connectors/hey/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1636
+    },
+    {
+      "id": "conn-himalayas",
+      "kind": "コネクタ文書",
+      "title": "Himalayas",
+      "path": "/opt/hatch/connectors/himalayas/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1706
+    },
+    {
+      "id": "conn-hootsuite",
+      "kind": "コネクタ文書",
+      "title": "Hootsuite",
+      "path": "/opt/hatch/connectors/hootsuite/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 4573
+    },
+    {
+      "id": "conn-hubspot",
+      "kind": "コネクタ文書",
+      "title": "HubSpot",
+      "path": "/opt/hatch/connectors/hubspot/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 6470
+    },
+    {
+      "id": "conn-ibotta",
+      "kind": "コネクタ文書",
+      "title": "Ibotta",
+      "path": "/opt/hatch/connectors/ibotta/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1511
+    },
+    {
+      "id": "conn-ifttt",
+      "kind": "コネクタ文書",
+      "title": "IFTTT",
+      "path": "/opt/hatch/connectors/ifttt/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1678
+    },
+    {
+      "id": "conn-ilu_rennik",
+      "kind": "コネクタ文書",
+      "title": "Ilu Rennik",
+      "path": "/opt/hatch/connectors/ilu_rennik/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1659
+    },
+    {
+      "id": "conn-inkmotion",
+      "kind": "コネクタ文書",
+      "title": "InkMotion",
+      "path": "/opt/hatch/connectors/inkmotion/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1256
+    },
+    {
+      "id": "conn-inkspired",
+      "kind": "コネクタ文書",
+      "title": "Inkspired",
+      "path": "/opt/hatch/connectors/inkspired/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1660
+    },
+    {
+      "id": "conn-instaport",
+      "kind": "コネクタ文書",
+      "title": "Instaport",
+      "path": "/opt/hatch/connectors/instaport/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1491
+    },
+    {
+      "id": "conn-instore",
+      "kind": "コネクタ文書",
+      "title": "instore",
+      "path": "/opt/hatch/connectors/instore/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1543
+    },
+    {
+      "id": "conn-intellist",
+      "kind": "コネクタ文書",
+      "title": "Intellist",
+      "path": "/opt/hatch/connectors/intellist/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1296
+    },
+    {
+      "id": "conn-introwise",
+      "kind": "コネクタ文書",
+      "title": "Introwise",
+      "path": "/opt/hatch/connectors/introwise/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1623
+    },
+    {
+      "id": "conn-invitio",
+      "kind": "コネクタ文書",
+      "title": "Invitio",
+      "path": "/opt/hatch/connectors/invitio/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1579
+    },
+    {
+      "id": "conn-ioconnex_document_converter",
+      "kind": "コネクタ文書",
+      "title": "IOConnex Document Converter",
+      "path": "/opt/hatch/connectors/ioconnex_document_converter/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1722
+    },
+    {
+      "id": "conn-jellypod",
+      "kind": "コネクタ文書",
+      "title": "Jellypod",
+      "path": "/opt/hatch/connectors/jellypod/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1378
+    },
+    {
+      "id": "conn-kaizer",
+      "kind": "コネクタ文書",
+      "title": "Kaizer",
+      "path": "/opt/hatch/connectors/kaizer/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1638
+    },
+    {
+      "id": "conn-kakaopay",
+      "kind": "コネクタ文書",
+      "title": "KakaoPay",
+      "path": "/opt/hatch/connectors/kakaopay/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 最小文書。認証: Settings > Wallet から接続（認可リンク）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 375
+    },
+    {
+      "id": "conn-keywordise",
+      "kind": "コネクタ文書",
+      "title": "Keywordise",
+      "path": "/opt/hatch/connectors/keywordise/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1289
+    },
+    {
+      "id": "conn-klook",
+      "kind": "コネクタ文書",
+      "title": "Klook",
+      "path": "/opt/hatch/connectors/klook/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 2172
+    },
+    {
+      "id": "conn-klynx",
+      "kind": "コネクタ文書",
+      "title": "Klynx",
+      "path": "/opt/hatch/connectors/klynx/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1608
+    },
+    {
+      "id": "conn-krea",
+      "kind": "コネクタ文書",
+      "title": "Krea",
+      "path": "/opt/hatch/connectors/krea/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1659
+    },
+    {
+      "id": "conn-kukini",
+      "kind": "コネクタ文書",
+      "title": "Kukini",
+      "path": "/opt/hatch/connectors/kukini/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1215
+    },
+    {
+      "id": "conn-lemlist",
+      "kind": "コネクタ文書",
+      "title": "lemlist",
+      "path": "/opt/hatch/connectors/lemlist/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1281
+    },
+    {
+      "id": "conn-lemonpost",
+      "kind": "コネクタ文書",
+      "title": "Lemonpost",
+      "path": "/opt/hatch/connectors/lemonpost/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1322
+    },
+    {
+      "id": "conn-lena",
+      "kind": "コネクタ文書",
+      "title": "Lena",
+      "path": "/opt/hatch/connectors/lena/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1256
+    },
+    {
+      "id": "conn-life360",
+      "kind": "コネクタ文書",
+      "title": "Life360",
+      "path": "/opt/hatch/connectors/life360/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1506
+    },
+    {
+      "id": "conn-linko",
+      "kind": "コネクタ文書",
+      "title": "Linko",
+      "path": "/opt/hatch/connectors/linko/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1626
+    },
+    {
+      "id": "conn-litehost",
+      "kind": "コネクタ文書",
+      "title": "Litehost",
+      "path": "/opt/hatch/connectors/litehost/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1597
+    },
+    {
+      "id": "conn-local_falcon",
+      "kind": "コネクタ文書",
+      "title": "Local Falcon",
+      "path": "/opt/hatch/connectors/local_falcon/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1343
+    },
+    {
+      "id": "conn-luau",
+      "kind": "コネクタ文書",
+      "title": "Luau",
+      "path": "/opt/hatch/connectors/luau/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1314
+    },
+    {
+      "id": "conn-lugg",
+      "kind": "コネクタ文書",
+      "title": "Lugg",
+      "path": "/opt/hatch/connectors/lugg/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 2826
+    },
+    {
+      "id": "conn-lulu_hypermarket",
+      "kind": "コネクタ文書",
+      "title": "Lulu Hypermarket",
+      "path": "/opt/hatch/connectors/lulu_hypermarket/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 9432
+    },
+    {
+      "id": "conn-luma",
+      "kind": "コネクタ文書",
+      "title": "Luma",
+      "path": "/opt/hatch/connectors/luma/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1231
+    },
+    {
+      "id": "conn-mallary",
+      "kind": "コネクタ文書",
+      "title": "Mallary",
+      "path": "/opt/hatch/connectors/mallary/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1685
+    },
+    {
+      "id": "conn-manifest",
+      "kind": "コネクタ文書",
+      "title": "Manifest",
+      "path": "/opt/hatch/connectors/manifest/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1651
+    },
+    {
+      "id": "conn-manufact",
+      "kind": "コネクタ文書",
+      "title": "Manufact",
+      "path": "/opt/hatch/connectors/manufact/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1434
+    },
+    {
+      "id": "conn-meang",
+      "kind": "コネクタ文書",
+      "title": "覓安居 Meang",
+      "path": "/opt/hatch/connectors/meang/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1495
+    },
+    {
+      "id": "conn-meltflex",
+      "kind": "コネクタ文書",
+      "title": "MeltFlex",
+      "path": "/opt/hatch/connectors/meltflex/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（When available節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1488
+    },
+    {
+      "id": "conn-mempipe",
+      "kind": "コネクタ文書",
+      "title": "Mempipe",
+      "path": "/opt/hatch/connectors/mempipe/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1689
+    },
+    {
+      "id": "conn-mercury",
+      "kind": "コネクタ文書",
+      "title": "Mercury",
+      "path": "/opt/hatch/connectors/mercury/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1715
+    },
+    {
+      "id": "conn-movemate",
+      "kind": "コネクタ文書",
+      "title": "MoveMate",
+      "path": "/opt/hatch/connectors/movemate/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1315
+    },
+    {
+      "id": "conn-myrealtrip_inc",
+      "kind": "コネクタ文書",
+      "title": "Myrealtrip",
+      "path": "/opt/hatch/connectors/myrealtrip_inc/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1525
+    },
+    {
+      "id": "conn-networkos",
+      "kind": "コネクタ文書",
+      "title": "NetworkOS",
+      "path": "/opt/hatch/connectors/networkos/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1633
+    },
+    {
+      "id": "conn-nikky",
+      "kind": "コネクタ文書",
+      "title": "Nikky (日記習慣)",
+      "path": "/opt/hatch/connectors/nikky/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1599
+    },
+    {
+      "id": "conn-novade",
+      "kind": "コネクタ文書",
+      "title": "Novade",
+      "path": "/opt/hatch/connectors/novade/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1698
+    },
+    {
+      "id": "conn-nyc_rsvps",
+      "kind": "コネクタ文書",
+      "title": "NYC RSVPs",
+      "path": "/opt/hatch/connectors/nyc_rsvps/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1246
+    },
+    {
+      "id": "conn-omakase",
+      "kind": "コネクタ文書",
+      "title": "Omakase",
+      "path": "/opt/hatch/connectors/omakase/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1254
+    },
+    {
+      "id": "conn-onsa",
+      "kind": "コネクタ文書",
+      "title": "Onsa",
+      "path": "/opt/hatch/connectors/onsa/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1222
+    },
+    {
+      "id": "conn-opendoor",
+      "kind": "コネクタ文書",
+      "title": "Opendoor",
+      "path": "/opt/hatch/connectors/opendoor/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1248
+    },
+    {
+      "id": "conn-opusclip",
+      "kind": "コネクタ文書",
+      "title": "OpusClip",
+      "path": "/opt/hatch/connectors/opusclip/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1269
+    },
+    {
+      "id": "conn-ors_clean",
+      "kind": "コネクタ文書",
+      "title": "ORS Clean",
+      "path": "/opt/hatch/connectors/ors_clean/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1253
+    },
+    {
+      "id": "conn-otter",
+      "kind": "コネクタ文書",
+      "title": "Otter",
+      "path": "/opt/hatch/connectors/otter/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1379
+    },
+    {
+      "id": "conn-ozvermont_southern_vermont_stays",
+      "kind": "コネクタ文書",
+      "title": "Ozvermont Southern Vermont Stays",
+      "path": "/opt/hatch/connectors/ozvermont_southern_vermont_stays/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1350
+    },
+    {
+      "id": "conn-pandadoc",
+      "kind": "コネクタ文書",
+      "title": "PandaDoc",
+      "path": "/opt/hatch/connectors/pandadoc/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1292
+    },
+    {
+      "id": "conn-pantry_persona",
+      "kind": "コネクタ文書",
+      "title": "Pantry Persona",
+      "path": "/opt/hatch/connectors/pantry_persona/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1481
+    },
+    {
+      "id": "conn-pantryfy",
+      "kind": "コネクタ文書",
+      "title": "Pantryfy",
+      "path": "/opt/hatch/connectors/pantryfy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1289
+    },
+    {
+      "id": "conn-paperoffice_ai",
+      "kind": "コネクタ文書",
+      "title": "PaperOffice AI",
+      "path": "/opt/hatch/connectors/paperoffice_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1307
+    },
+    {
+      "id": "conn-partypal",
+      "kind": "コネクタ文書",
+      "title": "PartyPal",
+      "path": "/opt/hatch/connectors/partypal/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1307
+    },
+    {
+      "id": "conn-pcexpress",
+      "kind": "コネクタ文書",
+      "title": "PCExpress",
+      "path": "/opt/hatch/connectors/pcexpress/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 14429
+    },
+    {
+      "id": "conn-peristyle_grocery_cart",
+      "kind": "コネクタ文書",
+      "title": "Peristyle Grocery Cart",
+      "path": "/opt/hatch/connectors/peristyle_grocery_cart/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1496
+    },
+    {
+      "id": "conn-perspective_ai",
+      "kind": "コネクタ文書",
+      "title": "Perspective AI",
+      "path": "/opt/hatch/connectors/perspective_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1722
+    },
+    {
+      "id": "conn-pethubble",
+      "kind": "コネクタ文書",
+      "title": "PetHubble",
+      "path": "/opt/hatch/connectors/pethubble/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（Limits節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1777
+    },
+    {
+      "id": "conn-piki",
+      "kind": "コネクタ文書",
+      "title": "Piki",
+      "path": "/opt/hatch/connectors/piki/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1576
+    },
+    {
+      "id": "conn-pixmoto_recipe_videos",
+      "kind": "コネクタ文書",
+      "title": "Pixmoto Recipe Videos",
+      "path": "/opt/hatch/connectors/pixmoto_recipe_videos/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1309
+    },
+    {
+      "id": "conn-playdrop",
+      "kind": "コネクタ文書",
+      "title": "PlayDrop",
+      "path": "/opt/hatch/connectors/playdrop/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1596
+    },
+    {
+      "id": "conn-pod_benchmark",
+      "kind": "コネクタ文書",
+      "title": "POD Benchmark",
+      "path": "/opt/hatch/connectors/pod_benchmark/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1283
+    },
+    {
+      "id": "conn-pointbagel",
+      "kind": "コネクタ文書",
+      "title": "PointBagel: Credit Card Rewards",
+      "path": "/opt/hatch/connectors/pointbagel/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1751
+    },
+    {
+      "id": "conn-pool",
+      "kind": "コネクタ文書",
+      "title": "Pool",
+      "path": "/opt/hatch/connectors/pool/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1179
+    },
+    {
+      "id": "conn-poptin",
+      "kind": "コネクタ文書",
+      "title": "Poptin - Email Marketing & Pop Ups",
+      "path": "/opt/hatch/connectors/poptin/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1351
+    },
+    {
+      "id": "conn-postiz",
+      "kind": "コネクタ文書",
+      "title": "Postiz",
+      "path": "/opt/hatch/connectors/postiz/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1314
+    },
+    {
+      "id": "conn-postpone",
+      "kind": "コネクタ文書",
+      "title": "Postpone",
+      "path": "/opt/hatch/connectors/postpone/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1327
+    },
+    {
+      "id": "conn-prophecy_ai",
+      "kind": "コネクタ文書",
+      "title": "Prophecy AI",
+      "path": "/opt/hatch/connectors/prophecy_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1618
+    },
+    {
+      "id": "conn-radisson_hotel_group",
+      "kind": "コネクタ文書",
+      "title": "Radisson Hotel Group",
+      "path": "/opt/hatch/connectors/radisson_hotel_group/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1460
+    },
+    {
+      "id": "conn-rankify",
+      "kind": "コネクタ文書",
+      "title": "Rankify",
+      "path": "/opt/hatch/connectors/rankify/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1566
+    },
+    {
+      "id": "conn-readezvous",
+      "kind": "コネクタ文書",
+      "title": "Readezvous",
+      "path": "/opt/hatch/connectors/readezvous/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1657
+    },
+    {
+      "id": "conn-relay",
+      "kind": "コネクタ文書",
+      "title": "Relay",
+      "path": "/opt/hatch/connectors/relay/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1550
+    },
+    {
+      "id": "conn-rememberthemilk",
+      "kind": "コネクタ文書",
+      "title": "Remember The Milk",
+      "path": "/opt/hatch/connectors/rememberthemilk/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1638
+    },
+    {
+      "id": "conn-rentradar",
+      "kind": "コネクタ文書",
+      "title": "RentRadar",
+      "path": "/opt/hatch/connectors/rentradar/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1262
+    },
+    {
+      "id": "conn-rescale",
+      "kind": "コネクタ文書",
+      "title": "ReScale",
+      "path": "/opt/hatch/connectors/rescale/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1263
+    },
+    {
+      "id": "conn-revup",
+      "kind": "コネクタ文書",
+      "title": "Revup",
+      "path": "/opt/hatch/connectors/revup/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1654
+    },
+    {
+      "id": "conn-royalbook",
+      "kind": "コネクタ文書",
+      "title": "RoyalBook",
+      "path": "/opt/hatch/connectors/royalbook/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1679
+    },
+    {
+      "id": "conn-ryanair",
+      "kind": "コネクタ文書",
+      "title": "Ryanair",
+      "path": "/opt/hatch/connectors/ryanair/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 5420
+    },
+    {
+      "id": "conn-ryze_ai",
+      "kind": "コネクタ文書",
+      "title": "Ryze AI",
+      "path": "/opt/hatch/connectors/ryze_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1485
+    },
+    {
+      "id": "conn-salesforce",
+      "kind": "コネクタ文書",
+      "title": "Salesforce",
+      "path": "/opt/hatch/connectors/salesforce/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 3363
+    },
+    {
+      "id": "conn-salonrenter",
+      "kind": "コネクタ文書",
+      "title": "SalonRenter for Muse",
+      "path": "/opt/hatch/connectors/salonrenter/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1635
+    },
+    {
+      "id": "conn-secondpage",
+      "kind": "コネクタ文書",
+      "title": "SecondPage",
+      "path": "/opt/hatch/connectors/secondpage/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1656
+    },
+    {
+      "id": "conn-security_ctf",
+      "kind": "コネクタ文書",
+      "title": "Security Capture the Flag",
+      "path": "/opt/hatch/connectors/security_ctf/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 最小文書。認証: 接続手順の記載なし（最小文書）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 530
+    },
+    {
+      "id": "conn-seller_profit_doctor",
+      "kind": "コネクタ文書",
+      "title": "Seller Profit Doctor",
+      "path": "/opt/hatch/connectors/seller_profit_doctor/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1285
+    },
+    {
+      "id": "conn-sengi",
+      "kind": "コネクタ文書",
+      "title": "Sengi",
+      "path": "/opt/hatch/connectors/sengi/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1628
+    },
+    {
+      "id": "conn-sentisense",
+      "kind": "コネクタ文書",
+      "title": "SentiSense",
+      "path": "/opt/hatch/connectors/sentisense/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1613
+    },
+    {
+      "id": "conn-sentworth",
+      "kind": "コネクタ文書",
+      "title": "Sentworth",
+      "path": "/opt/hatch/connectors/sentworth/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1642
+    },
+    {
+      "id": "conn-sequenzy",
+      "kind": "コネクタ文書",
+      "title": "Sequenzy",
+      "path": "/opt/hatch/connectors/sequenzy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1624
+    },
+    {
+      "id": "conn-servicepros_hub",
+      "kind": "コネクタ文書",
+      "title": "ServicePros Hub",
+      "path": "/opt/hatch/connectors/servicepros_hub/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1315
+    },
+    {
+      "id": "conn-shelvio",
+      "kind": "コネクタ文書",
+      "title": "Shelvio",
+      "path": "/opt/hatch/connectors/shelvio/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ（Limits節あり）。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1770
+    },
+    {
+      "id": "conn-shopee",
+      "kind": "コネクタ文書",
+      "title": "Shopee",
+      "path": "/opt/hatch/connectors/shopee/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 3559
+    },
+    {
+      "id": "conn-shopsbuilder",
+      "kind": "コネクタ文書",
+      "title": "ShopsBuilder",
+      "path": "/opt/hatch/connectors/shopsbuilder/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1678
+    },
+    {
+      "id": "conn-siftivo",
+      "kind": "コネクタ文書",
+      "title": "Siftivo",
+      "path": "/opt/hatch/connectors/siftivo/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1306
+    },
+    {
+      "id": "conn-siteship",
+      "kind": "コネクタ文書",
+      "title": "SiteShip: Business Websites",
+      "path": "/opt/hatch/connectors/siteship/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1337
+    },
+    {
+      "id": "conn-snipd",
+      "kind": "コネクタ文書",
+      "title": "Snipd",
+      "path": "/opt/hatch/connectors/snipd/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1253
+    },
+    {
+      "id": "conn-soclever",
+      "kind": "コネクタ文書",
+      "title": "soclever",
+      "path": "/opt/hatch/connectors/soclever/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1706
+    },
+    {
+      "id": "conn-solmarrow",
+      "kind": "コネクタ文書",
+      "title": "SolMarrow",
+      "path": "/opt/hatch/connectors/solmarrow/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1547
+    },
+    {
+      "id": "conn-sorted_travel",
+      "kind": "コネクタ文書",
+      "title": "Sorted Travel - Find Better Trips",
+      "path": "/opt/hatch/connectors/sorted_travel/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1657
+    },
+    {
+      "id": "conn-sos_invoice",
+      "kind": "コネクタ文書",
+      "title": "SOS Invoice",
+      "path": "/opt/hatch/connectors/sos_invoice/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1587
+    },
+    {
+      "id": "conn-source_verified_tax",
+      "kind": "コネクタ文書",
+      "title": "Source Verified Tax by ai2fin",
+      "path": "/opt/hatch/connectors/source_verified_tax/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1283
+    },
+    {
+      "id": "conn-sparkl_gg",
+      "kind": "コネクタ文書",
+      "title": "Sparkl.gg",
+      "path": "/opt/hatch/connectors/sparkl_gg/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1667
+    },
+    {
+      "id": "conn-speakapp",
+      "kind": "コネクタ文書",
+      "title": "SpeakApp",
+      "path": "/opt/hatch/connectors/speakapp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1529
+    },
+    {
+      "id": "conn-spill_singapore_deals",
+      "kind": "コネクタ文書",
+      "title": "Spill: Singapore Deals",
+      "path": "/opt/hatch/connectors/spill_singapore_deals/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1304
+    },
+    {
+      "id": "conn-spreeflo",
+      "kind": "コネクタ文書",
+      "title": "Spreeflo",
+      "path": "/opt/hatch/connectors/spreeflo/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1597
+    },
+    {
+      "id": "conn-starbucks",
+      "kind": "コネクタ文書",
+      "title": "Starbucks",
+      "path": "/opt/hatch/connectors/starbucks/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 5734
+    },
+    {
+      "id": "conn-staythere",
+      "kind": "コネクタ文書",
+      "title": "StayThere",
+      "path": "/opt/hatch/connectors/staythere/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1591
+    },
+    {
+      "id": "conn-stayvisible",
+      "kind": "コネクタ文書",
+      "title": "StayVisible",
+      "path": "/opt/hatch/connectors/stayvisible/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1289
+    },
+    {
+      "id": "conn-stocklens",
+      "kind": "コネクタ文書",
+      "title": "StockLens",
+      "path": "/opt/hatch/connectors/stocklens/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1256
+    },
+    {
+      "id": "conn-studocu",
+      "kind": "コネクタ文書",
+      "title": "Studocu",
+      "path": "/opt/hatch/connectors/studocu/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1620
+    },
+    {
+      "id": "conn-subo_the_survey_bot",
+      "kind": "コネクタ文書",
+      "title": "Subo the Survey Bot",
+      "path": "/opt/hatch/connectors/subo_the_survey_bot/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1293
+    },
+    {
+      "id": "conn-super_ai",
+      "kind": "コネクタ文書",
+      "title": "Super AI",
+      "path": "/opt/hatch/connectors/super_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1704
+    },
+    {
+      "id": "conn-superhuman",
+      "kind": "コネクタ文書",
+      "title": "Superhuman Mail",
+      "path": "/opt/hatch/connectors/superhuman/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1691
+    },
+    {
+      "id": "conn-swarm_by_foursquare",
+      "kind": "コネクタ文書",
+      "title": "Swarm by Foursquare",
+      "path": "/opt/hatch/connectors/swarm_by_foursquare/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1301
+    },
+    {
+      "id": "conn-sweetgreen",
+      "kind": "コネクタ文書",
+      "title": "Sweetgreen",
+      "path": "/opt/hatch/connectors/sweetgreen/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1270
+    },
+    {
+      "id": "conn-tabico",
+      "kind": "コネクタ文書",
+      "title": "Tabico",
+      "path": "/opt/hatch/connectors/tabico/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1608
+    },
+    {
+      "id": "conn-tai_ecosistema",
+      "kind": "コネクタ文書",
+      "title": "TAI - Ecosistema Inteligente",
+      "path": "/opt/hatch/connectors/tai_ecosistema/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1344
+    },
+    {
+      "id": "conn-taim",
+      "kind": "コネクタ文書",
+      "title": "Taim",
+      "path": "/opt/hatch/connectors/taim/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1544
+    },
+    {
+      "id": "conn-tella",
+      "kind": "コネクタ文書",
+      "title": "Tella",
+      "path": "/opt/hatch/connectors/tella/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1422
+    },
+    {
+      "id": "conn-tern_visa",
+      "kind": "コネクタ文書",
+      "title": "Tern Australian Visa Info",
+      "path": "/opt/hatch/connectors/tern_visa/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1715
+    },
+    {
+      "id": "conn-testbunny",
+      "kind": "コネクタ文書",
+      "title": "TestBunny",
+      "path": "/opt/hatch/connectors/testbunny/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1634
+    },
+    {
+      "id": "conn-testerswap",
+      "kind": "コネクタ文書",
+      "title": "TesterSwap",
+      "path": "/opt/hatch/connectors/testerswap/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1272
+    },
+    {
+      "id": "conn-textforge",
+      "kind": "コネクタ文書",
+      "title": "TextForge",
+      "path": "/opt/hatch/connectors/textforge/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1278
+    },
+    {
+      "id": "conn-the_meal_plan_vault",
+      "kind": "コネクタ文書",
+      "title": "The Meal Plan Vault",
+      "path": "/opt/hatch/connectors/the_meal_plan_vault/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1736
+    },
+    {
+      "id": "conn-the_prompting_company",
+      "kind": "コネクタ文書",
+      "title": "The Prompting Company",
+      "path": "/opt/hatch/connectors/the_prompting_company/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1642
+    },
+    {
+      "id": "conn-thetravelclub_ai",
+      "kind": "コネクタ文書",
+      "title": "TheTravelClub.ai",
+      "path": "/opt/hatch/connectors/thetravelclub_ai/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1287
+    },
+    {
+      "id": "conn-timeline_trips_places",
+      "kind": "コネクタ文書",
+      "title": "Timeline: Trips & Places",
+      "path": "/opt/hatch/connectors/timeline_trips_places/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1755
+    },
+    {
+      "id": "conn-tix_au",
+      "kind": "コネクタ文書",
+      "title": "TIX – theatre and live event ticket deals",
+      "path": "/opt/hatch/connectors/tix_au/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1333
+    },
+    {
+      "id": "conn-total_parks",
+      "kind": "コネクタ文書",
+      "title": "Total Parks",
+      "path": "/opt/hatch/connectors/total_parks/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1278
+    },
+    {
+      "id": "conn-tpc_benchmarks",
+      "kind": "コネクタ文書",
+      "title": "TPC Benchmarks",
+      "path": "/opt/hatch/connectors/tpc_benchmarks/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1661
+    },
+    {
+      "id": "conn-trainingdojo",
+      "kind": "コネクタ文書",
+      "title": "TrainingDojo",
+      "path": "/opt/hatch/connectors/trainingdojo/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1664
+    },
+    {
+      "id": "conn-tripcom",
+      "kind": "コネクタ文書",
+      "title": "Trip.com",
+      "path": "/opt/hatch/connectors/tripcom/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 8260
+    },
+    {
+      "id": "conn-trustandwill",
+      "kind": "コネクタ文書",
+      "title": "Trust & Will",
+      "path": "/opt/hatch/connectors/trustandwill/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1574
+    },
+    {
+      "id": "conn-trvlrr",
+      "kind": "コネクタ文書",
+      "title": "Trvlrr",
+      "path": "/opt/hatch/connectors/trvlrr/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1240
+    },
+    {
+      "id": "conn-turkish_airlines",
+      "kind": "コネクタ文書",
+      "title": "Turkish Airlines",
+      "path": "/opt/hatch/connectors/turkish_airlines/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1398
+    },
+    {
+      "id": "conn-typeform",
+      "kind": "コネクタ文書",
+      "title": "Typeform",
+      "path": "/opt/hatch/connectors/typeform/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1655
+    },
+    {
+      "id": "conn-voder",
+      "kind": "コネクタ文書",
+      "title": "VODER",
+      "path": "/opt/hatch/connectors/voder/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1299
+    },
+    {
+      "id": "conn-vritto",
+      "kind": "コネクタ文書",
+      "title": "Vritto",
+      "path": "/opt/hatch/connectors/vritto/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1389
+    },
+    {
+      "id": "conn-vurbalize",
+      "kind": "コネクタ文書",
+      "title": "Vurbalize",
+      "path": "/opt/hatch/connectors/vurbalize/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1691
+    },
+    {
+      "id": "conn-walmart",
+      "kind": "コネクタ文書",
+      "title": "Walmart",
+      "path": "/opt/hatch/connectors/walmart/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 24499
+    },
+    {
+      "id": "conn-wander",
+      "kind": "コネクタ文書",
+      "title": "Wander",
+      "path": "/opt/hatch/connectors/wander/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1228
+    },
+    {
+      "id": "conn-warp",
+      "kind": "コネクタ文書",
+      "title": "Warp",
+      "path": "/opt/hatch/connectors/warp/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1326
+    },
+    {
+      "id": "conn-wavelength",
+      "kind": "コネクタ文書",
+      "title": "Wavelength",
+      "path": "/opt/hatch/connectors/wavelength/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1348
+    },
+    {
+      "id": "conn-webcad",
+      "kind": "コネクタ文書",
+      "title": "WebCAD",
+      "path": "/opt/hatch/connectors/webcad/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1679
+    },
+    {
+      "id": "conn-wem_price_compare",
+      "kind": "コネクタ文書",
+      "title": "WEM Price Compare",
+      "path": "/opt/hatch/connectors/wem_price_compare/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1296
+    },
+    {
+      "id": "conn-wendy",
+      "kind": "コネクタ文書",
+      "title": "Wendy",
+      "path": "/opt/hatch/connectors/wendy/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1610
+    },
+    {
+      "id": "conn-wigoo",
+      "kind": "コネクタ文書",
+      "title": "Wigoo",
+      "path": "/opt/hatch/connectors/wigoo/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1589
+    },
+    {
+      "id": "conn-within",
+      "kind": "コネクタ文書",
+      "title": "within",
+      "path": "/opt/hatch/connectors/within/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: status が返す connect_url 経由（authorize-url なし）。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1255
+    },
+    {
+      "id": "conn-wix",
+      "kind": "コネクタ文書",
+      "title": "Wix",
+      "path": "/opt/hatch/connectors/wix/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1779
+    },
+    {
+      "id": "conn-wondering",
+      "kind": "コネクタ文書",
+      "title": "Wondering",
+      "path": "/opt/hatch/connectors/wondering/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1601
+    },
+    {
+      "id": "conn-woopsocial",
+      "kind": "コネクタ文書",
+      "title": "WoopSocial",
+      "path": "/opt/hatch/connectors/woopsocial/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1694
+    },
+    {
+      "id": "conn-workouter",
+      "kind": "コネクタ文書",
+      "title": "Workouter",
+      "path": "/opt/hatch/connectors/workouter/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1711
+    },
+    {
+      "id": "conn-xero",
+      "kind": "コネクタ文書",
+      "title": "Xero",
+      "path": "/opt/hatch/connectors/xero/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 3256
+    },
+    {
+      "id": "conn-xevol",
+      "kind": "コネクタ文書",
+      "title": "Xevol",
+      "path": "/opt/hatch/connectors/xevol/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1597
+    },
+    {
+      "id": "conn-zendesk",
+      "kind": "コネクタ文書",
+      "title": "Zendesk",
+      "path": "/opt/hatch/connectors/zendesk/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 4431
+    },
+    {
+      "id": "conn-zmanim_by_kavana",
+      "kind": "コネクタ文書",
+      "title": "Zmanim by Kavaná",
+      "path": "/opt/hatch/connectors/zmanim_by_kavana/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭を確認。全文読了は未実施）（形式: 定型スタブ。認証: 接続不要の記述あり。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 1555
+    },
+    {
+      "id": "conn-zocdoc",
+      "kind": "コネクタ文書",
+      "title": "Zocdoc",
+      "path": "/opt/hatch/connectors/zocdoc/CONNECTOR.md",
+      "domain": "コネクタ（外部サービス連携の仕様）",
+      "grade": 1,
+      "version": "ファイル更新日時 1980-01-01T00:00:00Z",
+      "read_at": "2026-12-15",
+      "status": "棚卸し（冒頭と見出しを確認。全文読了は未実施）（形式: 個別文書。認証: authorize-url の connect_url 経由。2026-12-15 の月次確認で新規登録）",
+      "size_bytes": 4511
     }
   ]
 }
