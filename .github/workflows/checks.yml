@@ -29,17 +29,32 @@ jobs:
           # gitleaks が履歴全体を走査できるよう、全履歴を取得する
           fetch-depth: 0
 
+      # gitleaks CLI を版と SHA-256 で固定して直接実行する。Action 経由の
+      # ライセンス要否判定は、ネットワークエラーで走査前に失敗するため使わない。
+      # 版更新時は公式リリースの checksums ファイル（またはリリース API の
+      # digest）で linux x64 tarball の SHA-256 を確認し、version と
+      # ハッシュの両方を書き換えること。
       - name: 秘密情報スキャン (gitleaks)
-        uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          version=8.30.1
+          archive="gitleaks_${version}_linux_x64.tar.gz"
+          workdir="$(mktemp -d)"
+          trap 'rm -rf "$workdir"' EXIT
+          curl -sSLf --retry 3 -o "$workdir/$archive" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${version}/$archive"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $workdir/$archive" \
+            | sha256sum -c -
+          tar -xzf "$workdir/$archive" -C "$workdir" gitleaks
+          "$workdir/gitleaks" git --redact=100 --no-banner -v .
 
       - name: ワークフローの検査 (actionlint)
         if: hashFiles('.github/workflows/*.yml', '.github/workflows/*.yaml') != ''
         run: |
-          curl -sSLf -o /tmp/actionlint.tar.gz https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
-          tar -xzf /tmp/actionlint.tar.gz -C /tmp actionlint
-          /tmp/actionlint
+          mkdir -p "$RUNNER_TEMP"
+          curl -sSLf -o "$RUNNER_TEMP/actionlint.tar.gz" https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
+          tar -xzf "$RUNNER_TEMP/actionlint.tar.gz" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint"
 
       - name: シェルスクリプトの検査 (shellcheck)
         if: hashFiles('scripts/*.sh', 'scripts/hooks/*') != ''
@@ -89,9 +104,14 @@ jobs:
         env:
           SEMGREP_SEND_METRICS: "off"
         run: |
-          python3 -m venv /tmp/semgrep-venv
-          /tmp/semgrep-venv/bin/pip install semgrep==1.182.1
-          /tmp/semgrep-venv/bin/semgrep scan --config p/ci --error --quiet
+          if [ -x /opt/actions-runner/tools/semgrep-venv/bin/semgrep ]; then
+            /opt/actions-runner/tools/semgrep-venv/bin/semgrep scan --config p/ci --error --quiet
+          else
+            mkdir -p "$RUNNER_TEMP"
+            python3 -m venv "$RUNNER_TEMP/semgrep-venv"
+            "$RUNNER_TEMP/semgrep-venv/bin/pip" install semgrep==1.182.1
+            "$RUNNER_TEMP/semgrep-venv/bin/semgrep" scan --config p/ci --error --quiet
+          fi
 
   environment:
     runs-on: [self-hosted, muse-vm]
@@ -133,7 +153,7 @@ jobs:
 
       - name: Node のセットアップ
         if: steps.detect.outputs.node == 'true'
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ${{ steps.detect.outputs.node_file }}
           package-manager-cache: false
@@ -201,13 +221,20 @@ jobs:
       - name: データフロー解析 (Pysa)
         if: steps.detect.outputs.python == 'true'
         run: |
-          python3 -m venv /tmp/pysa-venv
-          /tmp/pysa-venv/bin/pip install pyre-check==0.10.0 pyrefly==1.4.0
-          TAINT_DIR=$(find /tmp/pysa-venv -type d -name taint -path '*pyre_check*' | head -1)
-          PATH="/tmp/pysa-venv/bin:$PATH" /tmp/pysa-venv/bin/pyre --noninteractive analyze --no-verify \
+          if [ -d /opt/actions-runner/tools/pysa-venv ]; then
+            PYSA_VENV="/opt/actions-runner/tools/pysa-venv"
+          else
+            mkdir -p "$RUNNER_TEMP"
+            PYSA_VENV="$RUNNER_TEMP/pysa-venv"
+            python3 -m venv "$PYSA_VENV"
+            "$PYSA_VENV/bin/pip" install pyre-check==0.10.0 pyrefly==1.4.0
+          fi
+          mkdir -p "$RUNNER_TEMP/pysa-results"
+          TAINT_DIR=$(find "$PYSA_VENV" -type d -name taint -path '*pyre_check*' | head -1)
+          PATH="$PYSA_VENV/bin:$PATH" "$PYSA_VENV/bin/pyre" --noninteractive analyze --no-verify \
             --taint-models-path .pysa-models \
             --taint-models-path "$TAINT_DIR/common" \
             --taint-models-path "$TAINT_DIR/core_privacy_security" \
-            --save-results-to /tmp/pysa-results
+            --save-results-to "$RUNNER_TEMP/pysa-results"
           # pyre analyze は検出時も終了コード 0 のため、合否は errors.json の件数で判定する
-          python3 -c 'import json,sys; issues=json.load(open("/tmp/pysa-results/errors.json")); [print(e) for e in issues]; sys.exit(1 if issues else 0)'
+          python3 -c 'import json,sys; issues=json.load(open("'"$RUNNER_TEMP"'/pysa-results/errors.json")); [print(e) for e in issues]; sys.exit(1 if issues else 0)'
